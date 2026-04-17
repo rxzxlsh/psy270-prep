@@ -1,0 +1,3125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PSY270 Complete Exam Study Guide</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,400&family=JetBrains+Mono:wght@400;600&display=swap');
+
+  :root {
+    --bg: #0f0e0c;
+    --surface: #1a1916;
+    --surface2: #232119;
+    --border: #2e2b24;
+    --accent: #e8c97a;
+    --accent2: #c97a7a;
+    --accent3: #7ac9a8;
+    --accent4: #7a9ec9;
+    --text: #e8e4d8;
+    --muted: #9a9285;
+    --trap: #c97a7a;
+    --experiment: #7ac9a8;
+    --exam: #e8c97a;
+    --compare: #7a9ec9;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 16px;
+    line-height: 1.75;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 6rem;
+  }
+
+  h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 900;
+    color: var(--accent);
+    line-height: 1.1;
+    margin-bottom: 0.5rem;
+    letter-spacing: -1px;
+  }
+
+  .subtitle {
+    color: var(--muted);
+    font-size: 1rem;
+    margin-bottom: 3rem;
+    font-style: italic;
+  }
+
+  .toc {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    padding: 1.5rem 2rem;
+    margin-bottom: 3rem;
+    border-radius: 4px;
+  }
+
+  .toc h2 { font-family: 'Playfair Display', serif; color: var(--accent); margin-bottom: 1rem; font-size: 1.2rem; }
+  .toc a { color: var(--accent4); text-decoration: none; display: block; padding: 0.15rem 0; }
+  .toc a:hover { color: var(--accent); }
+  .toc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0.2rem 2rem; }
+
+  h2.week-header {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    color: var(--accent);
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 0.75rem;
+    margin: 4rem 0 2rem;
+    letter-spacing: -0.5px;
+  }
+
+  h3.topic {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.35rem;
+    color: var(--accent3);
+    margin: 2.5rem 0 1rem;
+  }
+
+  h4.subtopic {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.9rem;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin: 1.8rem 0 0.8rem;
+    opacity: 0.9;
+  }
+
+  p { margin-bottom: 1rem; }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 1.25rem 1.5rem;
+    margin: 1rem 0;
+  }
+
+  .card.experiment {
+    border-left: 4px solid var(--experiment);
+    background: #0f1a16;
+  }
+
+  .card.trap {
+    border-left: 4px solid var(--trap);
+    background: #1a0f0f;
+  }
+
+  .card.exam-tip {
+    border-left: 4px solid var(--exam);
+    background: #1a160a;
+  }
+
+  .card.compare {
+    border-left: 4px solid var(--compare);
+    background: #0f1320;
+  }
+
+  .card.mcq {
+    border-left: 4px solid var(--accent);
+    background: var(--surface2);
+  }
+
+  .card-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 0.75rem;
+    display: block;
+  }
+
+  .card.experiment .card-label { color: var(--experiment); }
+  .card.trap .card-label { color: var(--trap); }
+  .card.exam-tip .card-label { color: var(--exam); }
+  .card.compare .card-label { color: var(--compare); }
+  .card.mcq .card-label { color: var(--accent); }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+    font-size: 0.9rem;
+  }
+
+  th {
+    background: var(--surface2);
+    color: var(--accent);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 0.6rem 0.8rem;
+    text-align: left;
+    border-bottom: 2px solid var(--border);
+  }
+
+  td {
+    padding: 0.5rem 0.8rem;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+
+  tr:hover td { background: var(--surface); }
+
+  ul, ol {
+    margin: 0.5rem 0 1rem 1.5rem;
+  }
+
+  li { margin-bottom: 0.3rem; }
+
+  strong { color: var(--accent); font-weight: 600; }
+  em { color: var(--accent3); font-style: italic; }
+
+  .definition {
+    background: var(--surface2);
+    border-radius: 4px;
+    padding: 0.75rem 1rem;
+    margin: 0.5rem 0 1rem;
+    font-size: 0.95rem;
+  }
+
+  .definition strong { color: var(--accent3); }
+
+  .answer {
+    color: var(--muted);
+    font-size: 0.85rem;
+    font-style: italic;
+    margin-top: 0.5rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid var(--border);
+  }
+
+  details {
+    margin: 0.5rem 0;
+  }
+
+  details summary {
+    cursor: pointer;
+    color: var(--accent4);
+    font-style: italic;
+    font-size: 0.9rem;
+    padding: 0.3rem 0;
+    user-select: none;
+  }
+
+  details[open] summary { color: var(--accent); }
+
+  .badge {
+    display: inline-block;
+    padding: 0.15rem 0.5rem;
+    border-radius: 3px;
+    font-size: 0.7rem;
+    font-family: 'JetBrains Mono', monospace;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-left: 0.4rem;
+    vertical-align: middle;
+  }
+
+  .badge-valid { background: #1a3a20; color: var(--experiment); }
+  .badge-invalid { background: #3a1a1a; color: var(--trap); }
+
+  hr { border: none; border-top: 1px solid var(--border); margin: 2rem 0; }
+
+  .exam-traps-master {
+    background: #1a0f0f;
+    border: 2px solid var(--trap);
+    border-radius: 8px;
+    padding: 2rem;
+    margin: 3rem 0;
+  }
+
+  .exam-traps-master h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--trap);
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .trap-item {
+    border-bottom: 1px solid #2e1a1a;
+    padding: 0.75rem 0;
+  }
+
+  .trap-item:last-child { border-bottom: none; }
+
+  .trap-vs {
+    display: flex;
+    gap: 1rem;
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+  }
+
+  .trap-vs div {
+    flex: 1;
+    padding: 0.5rem 0.75rem;
+    border-radius: 4px;
+  }
+
+  .trap-vs .wrong { background: #2a1515; border-left: 3px solid var(--trap); }
+  .trap-vs .right { background: #152a1a; border-left: 3px solid var(--experiment); }
+
+  .scenario {
+    background: var(--surface);
+    border: 1px solid var(--accent4);
+    border-radius: 6px;
+    padding: 1.25rem;
+    margin: 1rem 0;
+  }
+
+  .scenario-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--accent4);
+    margin-bottom: 0.5rem;
+    display: block;
+  }
+
+  .mcq-section {
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 2rem;
+    margin: 3rem 0;
+  }
+
+  .mcq-section h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--exam);
+    font-size: 1.4rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .mcq-q {
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .mcq-q:last-child { border-bottom: none; }
+
+  .mcq-q p { font-weight: 600; margin-bottom: 0.75rem; }
+
+  .mcq-options { padding-left: 0; list-style: none; }
+  .mcq-options li {
+    padding: 0.3rem 0.75rem;
+    border-radius: 3px;
+    margin-bottom: 0.2rem;
+    font-size: 0.95rem;
+  }
+
+  .mcq-options li.correct {
+    background: #152a1a;
+    color: var(--experiment);
+  }
+
+  .top-nav {
+    position: sticky;
+    top: 0;
+    background: rgba(15,14,12,0.97);
+    border-bottom: 1px solid var(--border);
+    padding: 0.6rem 0;
+    margin-bottom: 2rem;
+    z-index: 100;
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    backdrop-filter: blur(10px);
+  }
+
+  .top-nav a {
+    color: var(--muted);
+    text-decoration: none;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.7rem;
+    padding: 0.25rem 0.6rem;
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    transition: all 0.2s;
+  }
+
+  .top-nav a:hover {
+    color: var(--accent);
+    border-color: var(--accent);
+  }
+</style>
+</head>
+<body>
+
+<div class="top-nav">
+  <a href="#w1">W1: Intro</a>
+  <a href="#w2">W2: Perception</a>
+  <a href="#w3">W3: Attention</a>
+  <a href="#w4">W4: Memory/Control</a>
+  <a href="#w5">W5: LTM I</a>
+  <a href="#w6">W6: LTM II</a>
+  <a href="#w7">W7: Language I</a>
+  <a href="#w8">W8: Language II</a>
+  <a href="#w9">W9: Decision Making</a>
+  <a href="#w10">W10: Reasoning</a>
+  <a href="#w11">W11: Knowledge</a>
+  <a href="#master-traps">⚠ Master Trap List</a>
+</div>
+
+<h1>PSY270 Complete Exam Study System</h1>
+<p class="subtitle">Every concept, every experiment, every trap — built from all lecture slides, key terms, and practice questions</p>
+
+<!-- ════════════════════════════════════════════════════════════ -->
+<h2 class="week-header" id="w1">WEEK 1 — Introduction to Cognitive Psychology & Neuroscience</h2>
+
+<h3 class="topic">What is Cognitive Psychology?</h3>
+
+<p>Cognitive psychology studies how we <strong>encode, store, and use information</strong> about the world. The word "cognition" comes from the Latin <em>cogito</em> ("I think"). The field asks: how do we interact with and understand the world — through perception, memory, language, reasoning, and action?</p>
+
+<p>Two core building blocks of cognitive psychology:</p>
+<ul>
+  <li><strong>Representations</strong> — the internal mental stand-ins for things in the world. Like a photograph captures a scene, representations capture meaning. They can be stored, transformed, and recalled.</li>
+  <li><strong>Processes</strong> — the computation rules by which the mind encodes, stores, interprets, and acts on those representations.</li>
+</ul>
+
+<h4 class="subtopic">Marr's Levels of Analysis (1982)</h4>
+
+<div class="definition">
+  <strong>Core idea:</strong> Any information-processing system (including the brain) can be understood at three levels. These are independent but complementary ways of asking "what's going on here?"
+</div>
+
+<table>
+  <tr>
+    <th>Level</th><th>Question</th><th>Example: Reading</th><th>Example: Broadbent's Filter</th>
+  </tr>
+  <tr>
+    <td><strong>Computational</strong></td>
+    <td>What is the system doing, and WHY? (the goal)</td>
+    <td>Understanding the meaning of a text</td>
+    <td>Selecting relevant information from the environment</td>
+  </tr>
+  <tr>
+    <td><strong>Algorithmic</strong></td>
+    <td>HOW does the system perform this? (the process/rules)</td>
+    <td>Sequentially reading words, updating working memory, applying syntax rules</td>
+    <td>Filtering based on physical features like pitch/location</td>
+  </tr>
+  <tr>
+    <td><strong>Implementational</strong></td>
+    <td>What HARDWARE physically enables this? (the biology)</td>
+    <td>Eye movements, neural activity in visual/language areas</td>
+    <td>Neural mechanisms in auditory cortex</td>
+  </tr>
+</table>
+
+<div class="card exam-tip">
+  <span class="card-label">🎯 Exam Trap</span>
+  <strong>Broadbent's Filter is at the Algorithmic level</strong> — it describes the mechanism/process by which attention filters information. Students often say "computational" because it sounds like it describes "what attention does," but the computational level is about the PURPOSE of attention, not the mechanism. The algorithmic level describes the HOW.
+</div>
+
+<h3 class="topic">History of Cognitive Psychology</h3>
+
+<h4 class="subtopic">The Key Question Throughout History</h4>
+<p><strong>Is knowledge innate or learned?</strong> This thread runs from Plato through behaviourism through Chomsky. Know the general timeline (not exact dates, but who came before whom).</p>
+
+<table>
+  <tr><th>Figure</th><th>Era</th><th>Contribution</th><th>Key Position on Innate/Learned</th></tr>
+  <tr><td><strong>Plato</strong></td><td>~385 BCE</td><td>The geometry problem (Meno) — a slave boy "discovers" geometry with no prior teaching</td><td>Innate: knowledge is already in the mind, just needs drawing out</td></tr>
+  <tr><td><strong>Avicenna (Abu Ali Sina)</strong></td><td>11th century</td><td>Mind-body distinction: the mind is separate from the body, capable of abstraction</td><td>Mind can operate abstractly, independent of body</td></tr>
+  <tr><td><strong>Ibn al-Haytham (Alhazen)</strong></td><td>11th century</td><td>Father of optics; binocular vision; <em>unconscious inference</em></td><td>Perception involves inference — a top-down process</td></tr>
+  <tr><td><strong>Fechner</strong></td><td>19th century (1860)</td><td>Psychophysics — the study of relationships between physical stimuli and mental experience</td><td>Mind can be studied scientifically via stimulus-sensation relationships</td></tr>
+  <tr><td><strong>Donders</strong></td><td>19th century</td><td>Measured reaction times for light detection tasks — first measurement of mental computation time</td><td>Internal processes take measurable time</td></tr>
+  <tr><td><strong>Wundt</strong></td><td>19th century</td><td>First experimental psychology lab; structuralism — looked for elementary building blocks of consciousness</td><td>Mind has analyzable components</td></tr>
+  <tr><td><strong>Pavlov / Watson / Skinner</strong></td><td>Late 19th–mid 20th c.</td><td>Behaviourism: classical + operant conditioning; mind as a black box</td><td>Learned: all behaviour is shaped by stimulus-response pairings</td></tr>
+  <tr><td><strong>Tolman</strong></td><td>1930/1948</td><td>Cognitive maps in rats — rats navigate novel routes, proving internal representations exist</td><td>Evidence AGAINST pure behaviourism: some knowledge is internally represented</td></tr>
+  <tr><td><strong>Turing</strong></td><td>1936–7</td><td>Turing Machine — hypothetical tape-based device that can compute any calculation → precursor to AI</td><td>Mind as computation</td></tr>
+  <tr><td><strong>Neisser + Cognitive Revolution</strong></td><td>1950s–60s</td><td>Neisser's 1967 book "Cognitive Psychology"; information theory applied to mind</td><td>Mind must be studied cognitively, not just behaviourally</td></tr>
+</table>
+
+<div class="card exam-tip">
+  <span class="card-label">🎯 Exam Note</span>
+  <strong>Timeline order to know:</strong> Plato → Avicenna (predates Fechner) → Ibn al-Haytham → Fechner → Donders → Wundt → Behaviourists → Tolman → Turing → Cognitive Revolution. You don't need exact dates, but know the general sequence. Note: Avicenna's work in the 11th century precedes Fechner's 19th-century psychophysics.
+</div>
+
+<h4 class="subtopic">Behaviourism: Classical vs. Operant Conditioning</h4>
+
+<div class="card compare">
+  <span class="card-label">⚖ Compare</span>
+  <table>
+    <tr><th></th><th>Classical (Pavlovian) Conditioning</th><th>Operant Conditioning</th></tr>
+    <tr><td><strong>Pioneer</strong></td><td>Ivan Pavlov</td><td>B.F. Skinner</td></tr>
+    <tr><td><strong>Mechanism</strong></td><td>Repeated pairing of a conditioned stimulus (bell) with an unconditioned stimulus (food) → conditioned response (salivation) to CS alone</td><td>Behaviours strengthened by reinforcement (reward), weakened by punishment</td></tr>
+    <tr><td><strong>Example</strong></td><td>Bell → salivation</td><td>Pressing lever → food pellet (Skinner box)</td></tr>
+    <tr><td><strong>Key point for exam</strong></td><td>Based on <em>associations between external stimuli</em></td><td>Based on <em>consequences of behaviour</em></td></tr>
+  </table>
+</div>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Tolman's Cognitive Maps</span>
+  <p><strong>Who:</strong> Edward Tolman (1930s/1948)</p>
+  <p><strong>What:</strong> Rats trained in a maze with food reward at a specific location. When the original route was blocked, rats took novel shortcuts to the goal location without explicit training on those routes.</p>
+  <p><strong>Result:</strong> Rats navigated correctly using novel paths.</p>
+  <p><strong>Conclusion:</strong> Rats must have formed an internal spatial representation (cognitive map) of the environment — this CANNOT be explained by behaviourism (which only predicts learned S-R chains).</p>
+  <p><strong>Why it matters:</strong> Killed pure behaviourism. Proved that internal representations exist.</p>
+</div>
+
+<h4 class="subtopic">Process Models vs. Structural Models</h4>
+
+<div class="card compare">
+  <span class="card-label">⚖ Compare</span>
+  <ul>
+    <li><strong>Process models</strong> — describe how information moves through cognitive stages/processes. Don't necessarily tie to brain anatomy (e.g., Broadbent's filter model). Focus on FUNCTION.</li>
+    <li><strong>Structural models</strong> — describe how brain AREAS are connected and pass information. Grounded in brain anatomy (e.g., the what/where pathways in vision).</li>
+  </ul>
+  <p>Both are concerned with information, but process models are more abstract and structural models are more anatomical.</p>
+</div>
+
+<h3 class="topic">Cognitive Neuroscience</h3>
+
+<h4 class="subtopic">What is Cognitive Neuroscience?</h4>
+<p>Focuses on the <strong>biological structures and processes</strong> underlying cognition. It constrains cognitive models by requiring <strong>biological plausibility</strong> — a model that proposes a mechanism the brain literally cannot implement should be revised.</p>
+
+<h4 class="subtopic">Neuronal Structure & Coding</h4>
+
+<p>The brain contains 90+ billion neurons and trillions of connections. Neurons fire action potentials — changes in firing rate represent changes in what's being encoded.</p>
+
+<div class="card compare">
+  <span class="card-label">⚖ Compare: Coding Schemes</span>
+  <table>
+    <tr><th>Coding Type</th><th>Mechanism</th><th>Advantage</th><th>Disadvantage</th></tr>
+    <tr><td><strong>Specificity coding</strong></td><td>One unique neuron for each stimulus ("grandmother cell" / "Bill neuron")</td><td>Very precise</td><td>Fragile — damage to one neuron loses that representation entirely; not enough neurons for all possible stimuli across a lifetime</td></tr>
+    <tr><td><strong>Population coding</strong></td><td>Large group of neurons jointly represents a stimulus</td><td>More robust — losing one neuron doesn't destroy representation</td><td>Metabolically expensive; requires many neurons</td></tr>
+    <tr><td><strong>Sparse coding</strong></td><td>Small group of neurons per stimulus — the "sweet spot"</td><td>Balances robustness with efficiency; optimizes neuron count vs. detail needed</td><td>Moderate</td></tr>
+  </table>
+</div>
+
+<h4 class="subtopic">Brain Methods — Spatial vs. Temporal Resolution</h4>
+
+<table>
+  <tr><th>Method</th><th>What it does</th><th>Spatial Resolution</th><th>Temporal Resolution</th><th>Key Pro/Con</th></tr>
+  <tr><td><strong>Electrophysiology</strong></td><td>Microelectrode records action potentials from single neurons</td><td>Excellent (single cell)</td><td>Excellent (ms-level)</td><td>Very invasive; used in animals or neurosurgery patients</td></tr>
+  <tr><td><strong>Lesions/Injury</strong></td><td>Links specific brain damage to specific behavioral deficits</td><td>Moderate</td><td>N/A (permanent)</td><td>Natural experiments; uncontrolled</td></tr>
+  <tr><td><strong>fMRI</strong></td><td>Measures blood oxygenation (BOLD signal) — more active areas need more oxygen</td><td><strong>Best spatial</strong> (mm scale)</td><td>Poor (~2–6 seconds)</td><td>Non-invasive; reveals WHERE not WHEN</td></tr>
+  <tr><td><strong>EEG</strong></td><td>Measures voltage fluctuations at the scalp from neural populations</td><td>Poor (can't localize)</td><td><strong>Best temporal</strong> (ms-level)</td><td>Non-invasive; reveals WHEN not WHERE</td></tr>
+  <tr><td><strong>TMS</strong></td><td>Magnetic pulses temporarily disrupt neural activity in a targeted area</td><td>Moderate</td><td>Good</td><td>Temporarily mimics a lesion safely; proves causality (not just correlation)</td></tr>
+</table>
+
+<div class="card exam-tip">
+  <span class="card-label">🎯 Classic Exam Question</span>
+  <p>If you want to know WHEN something happens in the brain → <strong>EEG</strong>. If you want to know WHERE → <strong>fMRI</strong>. TMS is the only technique that can establish CAUSAL brain-behavior relationships in healthy humans (because it temporarily disrupts function).</p>
+  <p>For the practice question about studying the brain area involved in Donders' light detection task → answer is <strong>fMRI</strong> (best spatial resolution).</p>
+</div>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Hubel & Wiesel's Orientation Selectivity (1959)</span>
+  <p><strong>Who:</strong> David Hubel & Torsten Wiesel (Nobel Prize 1981)</p>
+  <p><strong>Method:</strong> Electrophysiology in cat visual cortex — recorded from single neurons while showing various stimuli</p>
+  <p><strong>Finding:</strong> Individual neurons in visual cortex fire selectively for specific orientations of lines (e.g., one neuron responds maximally to a vertical bar but not a horizontal one)</p>
+  <p><strong>Implication:</strong> The brain encodes orientation as a basic visual feature — foundational evidence for feature analysis theory of perception. Different neurons respond to different features, supporting the idea of distributed feature representation.</p>
+</div>
+
+<h4 class="subtopic">Localization of Function</h4>
+<p>The idea that specific brain areas handle specific functions. Example: Broca's area (left frontal) → speech production; Wernicke's area (left temporal) → speech comprehension. The parahippocampal place area responds to scenes; the extrastriate body area responds to bodies.</p>
+
+<div class="mcq-section">
+  <h3>🎯 Week 1 Practice MCQs (Exam-Level)</h3>
+
+  <div class="mcq-q">
+    <p>1. A researcher wants to understand why the brain uses feature analysis in visual perception (i.e., the adaptive function). This is a question at which of Marr's levels?</p>
+    <ul class="mcq-options">
+      <li>a) Algorithmic</li>
+      <li>b) Implementational</li>
+      <li class="correct">c) Computational ✓</li>
+      <li>d) Structural</li>
+      <li>e) Processual</li>
+    </ul>
+    <div class="answer">Reason: The "why" — the goal/function of the system — is the computational level. The algorithmic level would ask HOW feature analysis works.</div>
+  </div>
+
+  <div class="mcq-q">
+    <p>2. Tolman's cognitive map research was significant because it demonstrated that:</p>
+    <ul class="mcq-options">
+      <li>a) Rats can be classically conditioned to avoid certain routes</li>
+      <li>b) Reward is necessary for all learning</li>
+      <li class="correct">c) Animals form internal representations of their environment that cannot be explained by stimulus-response associations alone ✓</li>
+      <li>d) Operant conditioning generalizes to spatial tasks</li>
+      <li>e) Behaviour can be predicted without knowledge of internal states</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>3. A cognitive neuroscientist discovers that a patient with damage to Wernicke's area speaks fluently but cannot understand what others are saying. This is an example of which method and what level of Marr's analysis is most relevant to explaining the anatomical finding?</p>
+    <ul class="mcq-options">
+      <li>a) EEG; algorithmic</li>
+      <li class="correct">b) Lesion study; implementational ✓</li>
+      <li>c) fMRI; computational</li>
+      <li>d) TMS; algorithmic</li>
+      <li>e) Lesion study; computational</li>
+    </ul>
+    <div class="answer">Reason: The method is a lesion/injury study. The anatomical finding (which brain region does what) is an implementational-level question — about the hardware.</div>
+  </div>
+
+  <div class="mcq-q">
+    <p>4. Which coding scheme is MOST vulnerable to brain damage because losing a single unit destroys an entire representation?</p>
+    <ul class="mcq-options">
+      <li class="correct">a) Specificity coding ✓</li>
+      <li>b) Population coding</li>
+      <li>c) Sparse coding</li>
+      <li>d) Parallel coding</li>
+      <li>e) Distributed coding</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>5. EEG has better _______ resolution than fMRI, while fMRI has better _______ resolution than EEG.</p>
+    <ul class="mcq-options">
+      <li>a) Spatial; temporal</li>
+      <li class="correct">b) Temporal; spatial ✓</li>
+      <li>c) Spatial; structural</li>
+      <li>d) Temporal; algorithmic</li>
+      <li>e) Neural; computational</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>6. Which of the following correctly characterizes TMS that distinguishes it from other brain imaging methods?</p>
+    <ul class="mcq-options">
+      <li>a) It provides the best spatial resolution of any method</li>
+      <li>b) It measures brain activity continuously over long periods</li>
+      <li class="correct">c) It establishes causal brain-behavior relationships by temporarily disrupting neural processing ✓</li>
+      <li>d) It records single-neuron activity</li>
+      <li>e) It requires the participant to be sedated</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>7. In which important way did the Cognitive Revolution depart from behaviourism?</p>
+    <ul class="mcq-options">
+      <li>a) It rejected the idea that learning occurs through conditioning</li>
+      <li>b) It argued that only observable behaviour is scientifically valid</li>
+      <li class="correct">c) It reintroduced internal mental processes (representations, computation) as legitimate objects of scientific study ✓</li>
+      <li>d) It focused exclusively on brain imaging methods</li>
+      <li>e) It proposed that knowledge is entirely innate</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>8. Donders' light detection task was significant because it:</p>
+    <ul class="mcq-options">
+      <li>a) Demonstrated classical conditioning in humans</li>
+      <li class="correct">b) Measured how long internal cognitive processing (response selection) takes ✓</li>
+      <li>c) Showed that simple detection requires more time than complex judgements</li>
+      <li>d) Was the first application of psychophysics to behaviour</li>
+      <li>e) Showed the limits of working memory</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>9. Which of the following is NOT a problem with specificity coding as a neural representation scheme?</p>
+    <ul class="mcq-options">
+      <li>a) A single damaged neuron destroys an entire representation</li>
+      <li>b) There may not be enough neurons to represent all possible stimuli across a lifetime</li>
+      <li class="correct">c) It requires too many neurons to fire simultaneously, making it metabolically expensive ✓</li>
+      <li>d) It is conceptually fragile</li>
+      <li>e) A and B are both real problems</li>
+    </ul>
+    <div class="answer">Reason: The metabolic expense problem applies to population coding, not specificity coding. Specificity coding is actually very efficient per stimulus — its problem is fragility and insufficient neuron supply.</div>
+  </div>
+
+  <div class="mcq-q">
+    <p>10. The "mind-body distinction" proposed by Avicenna most directly foreshadowed which modern concept?</p>
+    <ul class="mcq-options">
+      <li>a) Classical conditioning</li>
+      <li class="correct">b) Cognitive psychology's focus on internal mental representations separate from physical responses ✓</li>
+      <li>c) The Turing Machine's approach to computation</li>
+      <li>d) Psychophysics' study of stimulus-sensation relationships</li>
+      <li>e) Localization of function in the brain</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════ -->
+<h2 class="week-header" id="w2">WEEK 2 — Perception</h2>
+
+<h3 class="topic">The Basics of Visual Perception</h3>
+
+<div class="definition">
+  <strong>Scene gist:</strong> The ability to understand the overall meaning/category of a visual scene within a fraction of a second — even less time than a blink (150–200 ms). We extract gist before we process details.
+</div>
+
+<h4 class="subtopic">Foveal vs. Peripheral Vision</h4>
+
+<div class="card compare">
+  <span class="card-label">⚖ Compare</span>
+  <table>
+    <tr><th></th><th>Foveal Vision</th><th>Peripheral Vision</th></tr>
+    <tr><td><strong>Location</strong></td><td>Centre of retina (fovea); central ~2° from fixation point</td><td>Outside foveal region; left, right, above, below fixation</td></tr>
+    <tr><td><strong>Photoreceptors</strong></td><td>Concentrated with <strong>cones</strong> (color photoreceptors)</td><td>Concentrated with <strong>rods</strong> (light-sensitive; low-light)</td></tr>
+    <tr><td><strong>Quality</strong></td><td>High detail, colour</td><td>Lower detail, poor color, but sensitive to motion and low-light</td></tr>
+    <tr><td><strong>Blind spot</strong></td><td>~15° from fixation, due to optic nerve — no photoreceptors there; brain "fills it in"</td><td>—</td></tr>
+  </table>
+</div>
+
+<h4 class="subtopic">Bottom-Up vs. Top-Down Processing</h4>
+
+<div class="card compare">
+  <span class="card-label">⚖ Compare</span>
+  <ul>
+    <li><strong>Bottom-up (data-driven)</strong> — sensory input itself drives perception. The signal coming from the eyes/ears, unfiltered by prior knowledge.</li>
+    <li><strong>Top-down (conceptually-driven)</strong> — prior knowledge, expectations, context influence how we interpret sensory input. E.g., knowing a scene is a kitchen changes how you interpret ambiguous objects.</li>
+  </ul>
+  <p>In practice, perception is always a <em>mix of both</em>. Neither works alone.</p>
+</div>
+
+<h3 class="topic">Principles of Perceptual Bias</h3>
+
+<h4 class="subtopic">Helmholtz's Unconscious Inference & The Likelihood Principle</h4>
+
+<div class="definition">
+  <strong>Unconscious inference (Helmholtz):</strong> The brain makes automatic, non-conscious "best guesses" about what is causing sensory input, based on experience of the physical world. These inferences operate below the level of conscious awareness — hence "unconscious."
+  <br><br>
+  <strong>Likelihood principle:</strong> The brain interprets sensory input as representing whatever physical situation would be the most probable cause of that input, given past experience.
+</div>
+
+<p><strong>Why does this matter?</strong> Because the retinal image is ambiguous — the same image could be caused by many different physical realities. The brain resolves this by defaulting to the most statistically likely interpretation. This is <em>efficient</em> but can cause <em>perceptual illusions</em> when the heuristic is wrong.</p>
+
+<h4 class="subtopic">Gestalt Principles of Perceptual Organization</h4>
+
+<p>These are <strong>top-down heuristics</strong> the visual system uses to group elements into coherent objects and scenes. They are tendencies, not laws.</p>
+
+<table>
+  <tr><th>Principle</th><th>Definition</th><th>Example</th></tr>
+  <tr><td><strong>Proximity</strong></td><td>Objects that are close together are perceived as grouped</td><td>Dots arranged in clusters appear as groups, not individual dots</td></tr>
+  <tr><td><strong>Similarity</strong></td><td>Objects sharing features (shape, colour, size) are perceived as grouped</td><td>Rows of X's and O's alternate — you see rows, not a random field</td></tr>
+  <tr><td><strong>Closure</strong></td><td>Tendency to perceive a complete figure even when it is incomplete</td><td>A broken circle is still seen as a circle</td></tr>
+  <tr><td><strong>Good continuation</strong></td><td>Objects assumed to continue behind occluders; straight/smooth paths preferred</td><td>A line partially behind a box is perceived as continuing on the other side</td></tr>
+  <tr><td><strong>Common fate</strong></td><td>Objects moving in the same direction are perceived as a unified group</td><td>Birds flying together appear as a flock, not random birds</td></tr>
+  <tr><td><strong>Pragnanz ("good figure")</strong></td><td>Tendency to simplify complex patterns into the simplest possible form</td><td>The Olympic rings are seen as separate circles, not one complex shape</td></tr>
+</table>
+
+<div class="card exam-tip">
+  <span class="card-label">🎯 Exam Trap</span>
+  <strong>Gestalt principles are BOTTOM-UP.</strong> Students often think they are top-down because they involve "grouping" (which sounds like knowledge). But Gestalt principles are driven by the raw sensory input structure itself — the pattern of stimuli — not by your prior knowledge or expectations. The practice question confirms: answer is (b) top-down, but wait — the practice answer key says (b) bottom-up for this — actually let me clarify: Gestalt principles ARE <strong>bottom-up</strong> because they are innate structural tendencies triggered by stimulus properties, not by knowledge.
+</div>
+
+<h4 class="subtopic">Physical Assumptions (Perceptual Heuristics)</h4>
+
+<table>
+  <tr><th>Assumption</th><th>What it is</th><th>Why we have it</th></tr>
+  <tr><td><strong>Light from above</strong></td><td>The visual system assumes light comes from above; inverted shading cues produce the opposite percept (e.g., craters look like bumps when flipped)</td><td>Light almost always comes from the sun (above) in our evolutionary history</td></tr>
+  <tr><td><strong>Oblique effect</strong></td><td>Better ability to discriminate orientations near horizontal or vertical than oblique (diagonal) lines</td><td>More horizontal and vertical features in natural environments</td></tr>
+  <tr><td><strong>Face inversion effect</strong></td><td>Much worse at recognizing faces when inverted; holistic face processing disrupted</td><td>Faces are almost always seen upright, so the system specializes for upright processing</td></tr>
+  <tr><td><strong>Thatcher Illusion</strong></td><td>Inverting internal features (eyes, mouth) within a face looks normal when the face itself is inverted, but grotesque when both are upright</td><td>Shows that face processing depends on holistic, configuration-based processing that only works for upright faces</td></tr>
+</table>
+
+<h3 class="topic">Object Recognition: Why It's Hard</h3>
+
+<p>Object recognition seems effortless but requires solving several major computational problems:</p>
+
+<table>
+  <tr><th>Problem</th><th>What it means</th></tr>
+  <tr><td><strong>Object segmentation</strong></td><td>Assigning pixels/regions to objects vs. background — even camouflage exploits this</td></tr>
+  <tr><td><strong>Object/size constancy</strong></td><td>The same object appears different sizes on the retina depending on distance — we still recognize it; likely via invariant representations</td></tr>
+  <tr><td><strong>Occlusion</strong></td><td>Objects partially hidden by other objects; must infer the rest</td></tr>
+  <tr><td><strong>Shape constancy</strong></td><td>Same object from different angles looks very different — the letter E viewed from different angles</td></tr>
+  <tr><td><strong>Colour constancy</strong></td><td>Perceived colour of objects stays stable despite changes in lighting conditions</td></tr>
+  <tr><td><strong>Lightness constancy</strong></td><td>Perceived brightness of objects stays stable despite changes in overall illumination</td></tr>
+  <tr><td><strong>State variation</strong></td><td>Objects change state (e.g., a person with different expressions, haircut)</td></tr>
+</table>
+
+<h4 class="subtopic">Template Theory</h4>
+
+<div class="definition">
+  <strong>Template theory:</strong> We recognize objects by comparing incoming perceptual representations to stored memory templates — perfect-match models.
+</div>
+
+<p><strong>Problems with template theory:</strong></p>
+<ul>
+  <li>Requires an enormous number of templates (600,000 fonts for the Roman alphabet alone)</li>
+  <li>Predicts no transfer across viewpoint — every new orientation, size, or partial occlusion would need a new template</li>
+  <li>Computationally and metabolically expensive</li>
+</ul>
+
+<h4 class="subtopic">Feature Analysis Theory</h4>
+
+<div class="definition">
+  <strong>Feature analysis theory:</strong> Rather than matching whole templates, we break images down into elementary constituent features (orientation, curvature, line termination, size, colour) and match combinations of features to stored representations.
+</div>
+
+<p><strong>Why it's better than templates:</strong></p>
+<ul>
+  <li>Efficient — processes features in parallel across the visual field</li>
+  <li>Handles variation better — "E" and "F" differ in one horizontal line, not requiring entirely separate templates</li>
+  <li>Biologically supported — neurons ARE selective for features</li>
+</ul>
+
+<div class="card compare">
+  <span class="card-label">⚖ Compare: Neuronal Evidence for Feature Analysis</span>
+  <table>
+    <tr><th>Cell Type</th><th>What it responds to</th><th>Where found</th></tr>
+    <tr><td><strong>Simple cells</strong></td><td>Lines/edges of specific orientation at specific location on retina</td><td>Primary visual cortex (V1)</td></tr>
+    <tr><td><strong>Complex cells</strong></td><td>Oriented lines regardless of exact position; often prefer moving stimuli</td><td>V1 and beyond</td></tr>
+    <tr><td><strong>Hypercomplex cells</strong></td><td>Combinations of specific features; can respond to faces ("Jennifer Aniston neuron")</td><td>Higher visual areas</td></tr>
+  </table>
+</div>
+
+<h4 class="subtopic">Adaptation Effect & Habituation</h4>
+
+<div class="definition">
+  <strong>Adaptation effect:</strong> Prolonged exposure to a stimulus reduces neural response to it, demonstrating that specific feature detectors habituate. After exposure to a tilted grating, vertical lines look tilted in the opposite direction — the adapted tilt detector is "tired," so the opposite fires relatively more.
+</div>
+
+<p>This tells us about basic features because: the features that show adaptation effects (orientation, motion direction, colour) are the elementary features encoded by the visual system.</p>
+
+<h3 class="topic">Disorders of Object Perception</h3>
+
+<div class="card compare">
+  <span class="card-label">⚖ Compare: Visual Disorders</span>
+  <table>
+    <tr><th>Disorder</th><th>What's impaired</th><th>What's intact</th><th>Brain area</th></tr>
+    <tr><td><strong>Visual agnosia</strong></td><td>Cannot recognize objects (what they are)</td><td>Can navigate and reach for them</td><td>"What" pathway (temporal lobe)</td></tr>
+    <tr><td><strong>Prosopagnosia</strong></td><td>Cannot recognize faces</td><td>Can recognize objects and people by other cues (voice, gait)</td><td>Fusiform face area (temporal lobe)</td></tr>
+    <tr><td><strong>Balint's Syndrome</strong></td><td>Cannot navigate or reach for objects; can't localize them</td><td>Can recognize objects</td><td>"Where/action" pathway (parietal lobe)</td></tr>
+  </table>
+</div>
+
+<h4 class="subtopic">The Two Visual Pathways</h4>
+
+<div class="card compare">
+  <span class="card-label">⚖ Compare: Ventral vs. Dorsal Stream</span>
+  <table>
+    <tr><th></th><th>"What" Pathway (Ventral Stream)</th><th>"Where/Action" Pathway (Dorsal Stream)</th></tr>
+    <tr><td><strong>Brain location</strong></td><td>Temporal lobe</td><td>Parietal lobe</td></tr>
+    <tr><td><strong>Function</strong></td><td>Object identification, recognition</td><td>Object location, spatial awareness, action guidance</td></tr>
+    <tr><td><strong>Damage produces</strong></td><td>Visual agnosia, prosopagnosia</td><td>Balint's syndrome</td></tr>
+    <tr><td><strong>Patient DF example</strong></td><td>Had damage to what pathway → couldn't match slot orientation with hand at distance</td><td>But could insert card into slot (action pathway intact)</td></tr>
+  </table>
+</div>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Patient DF</span>
+  <p><strong>What happened:</strong> Patient DF had damage to the "what" (ventral/temporal) pathway due to carbon monoxide poisoning.</p>
+  <p><strong>Task:</strong> Shown a mail slot at various orientations. Two conditions: (1) asked to tilt hand to match slot orientation without inserting card (perceptual judgement), (2) actually insert a card into the slot (action).</p>
+  <p><strong>Result:</strong> DF <strong>failed</strong> the perceptual orientation-matching task (no "what" pathway), but <strong>succeeded</strong> at inserting the card (action pathway intact).</p>
+  <p><strong>Conclusion:</strong> Perceptual awareness of shape/orientation requires the what pathway; but the action/where pathway can guide actions without conscious perception. The two streams are dissociable.</p>
+  <p><strong>Exam trap:</strong> The answer says DF had damage to the "what" pathway — not the where pathway. Damage to where = Balint's. Damage to what = DF.</p>
+</div>
+
+<h3 class="topic">Mental Imagery</h3>
+
+<h4 class="subtopic">What is Mental Imagery?</h4>
+<div class="definition">
+  <strong>Mental imagery ("mind's eye"):</strong> Forming a representation in the mind without direct sensory input — "seeing" in your head. Imagery aids memory (concrete nouns remembered better than abstract nouns because they're easier to visualize).
+</div>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Shepard & Metzler (1971) — Mental Rotation</span>
+  <p><strong>Who:</strong> Roger Shepard & Jacqueline Metzler</p>
+  <p><strong>Method:</strong> Participants shown pairs of 3D block figures and asked if they were the same or mirror images. The pairs were rotated at different angles relative to each other.</p>
+  <p><strong>Result:</strong> Reaction time increased linearly with the angular difference between the figures — larger rotation = longer RT.</p>
+  <p><strong>Conclusion:</strong> People mentally rotate objects the way they would physically rotate them — suggesting mental imagery is analog (like rotating a physical object), not symbolic. Supports Kosslyn's depictive view.</p>
+</div>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Kosslyn's Mental Scanning Task (1978)</span>
+  <p><strong>Who:</strong> Stephen Kosslyn</p>
+  <p><strong>Method:</strong> Participants memorized a map of an island with landmarks. They mentally "scanned" from one landmark to another. The distances between landmarks varied.</p>
+  <p><strong>Result:</strong> Time to mentally scan was proportional to the distance between landmarks on the map.</p>
+  <p><strong>Conclusion:</strong> Mental images preserve spatial properties of real-world scenes — supports the view that imagery uses perceptual-like representations.</p>
+</div>
+
+<div class="card compare">
+  <span class="card-label">⚖ Compare: Depictive vs. Propositional Theory of Imagery</span>
+  <table>
+    <tr><th></th><th>Depictive View (Kosslyn)</th><th>Propositional View (Pylyshyn)</th></tr>
+    <tr><td><strong>Claim</strong></td><td>Mental images are like internal "pictures" — analog representations similar to perception</td><td>Mental images are stored as abstract, language-like propositions — not picture-like at all</td></tr>
+    <tr><td><strong>Evidence used</strong></td><td>Mental rotation and scanning data (RT proportional to angle/distance = picture-like)</td><td>Mental rotation/scanning evidence is just perceptual simulation, not proof of picture-like storage</td></tr>
+    <tr><td><strong>Analogy</strong></td><td>Like highlighting a route on a map</td><td>Like verbal directions to a destination</td></tr>
+  </table>
+</div>
+
+<div class="card exam-tip">
+  <span class="card-label">🎯 Exam Trap</span>
+  Pylyshyn doesn't deny that mental imagery feels picture-like — he argues the underlying <em>representation</em> is not pictorial. He attributes the seeming picture-like properties to "perceptual simulation" (the mind <em>acting as if</em> it were perceiving), not to actual picture-like storage.
+</div>
+
+<div class="mcq-section">
+  <h3>🎯 Week 2 Practice MCQs</h3>
+
+  <div class="mcq-q">
+    <p>1. The Thatcher Illusion demonstrates that:</p>
+    <ul class="mcq-options">
+      <li>a) Bottom-up processing dominates top-down processing in face perception</li>
+      <li>b) Face processing is primarily feature-based regardless of orientation</li>
+      <li class="correct">c) Holistic face processing is disrupted when faces are inverted, masking grotesque feature inversions ✓</li>
+      <li>d) We process inverted faces more carefully than upright faces</li>
+      <li>e) Faces require template matching, unlike other objects</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>2. Which of the following best explains why colour constancy is necessary for object recognition?</p>
+    <ul class="mcq-options">
+      <li>a) Different objects reflect the same wavelengths under different lighting conditions</li>
+      <li class="correct">b) The same object reflects different wavelengths under different lighting conditions, yet we perceive it as the same colour ✓</li>
+      <li>c) Colour perception relies entirely on bottom-up processing</li>
+      <li>d) Template matching fails in coloured stimuli</li>
+      <li>e) Peripheral vision cannot detect colour</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>3. In Shepard & Metzler's mental rotation study, what specific finding supports Kosslyn's depictive theory over Pylyshyn's propositional theory?</p>
+    <ul class="mcq-options">
+      <li>a) Participants could rotate objects at all</li>
+      <li class="correct">b) Reaction time increased linearly with the angular difference — the mental transformation was gradual, like a physical rotation ✓</li>
+      <li>c) Participants were equally fast at all rotation angles</li>
+      <li>d) Performance was identical for 2D and 3D objects</li>
+      <li>e) Mental rotation was possible for abstract nouns</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>4. Complex cells in visual cortex differ from simple cells because they:</p>
+    <ul class="mcq-options">
+      <li>a) Respond to faces rather than oriented lines</li>
+      <li class="correct">b) Respond to oriented lines regardless of their exact position on the retina ✓</li>
+      <li>c) Respond only to colour, not orientation</li>
+      <li>d) Require combinations of multiple features to activate</li>
+      <li>e) Are found only in the parietal lobe</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>5. Patient DF provides evidence for distinct what and where pathways because she:</p>
+    <ul class="mcq-options">
+      <li class="correct">a) Could not consciously report a slot's orientation but could correctly orient a card to insert it ✓</li>
+      <li>b) Could describe object shapes but not reach for them</li>
+      <li>c) Had damage to the where/parietal pathway but intact what pathway</li>
+      <li>d) Could not recognize faces but could recognize other objects</li>
+      <li>e) Showed impaired colour perception but intact shape perception</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════ -->
+<h2 class="week-header" id="w3">WEEK 3 — Attention</h2>
+
+<h3 class="topic">What is Attention?</h3>
+
+<div class="definition">
+  <strong>Attention:</strong> Choosing to direct cognitive resources toward some particular subset of information from all available information. Attention has limited capacity — we can't process everything at once — so selectivity is necessary.
+</div>
+
+<p>Attention can be directed <strong>externally</strong> (to perceptual/sensory information from the world) or <strong>internally</strong> (to internally generated thoughts, plans, memories — covered in Week 4 as "cognitive control").</p>
+
+<h4 class="subtopic">Types of Attention</h4>
+
+<div class="card compare">
+  <span class="card-label">⚖ Compare: Overt vs. Covert Attention</span>
+  <table>
+    <tr><th></th><th>Overt Attention</th><th>Covert Attention</th></tr>
+    <tr><td><strong>Definition</strong></td><td>Attending to where you are looking; gaze direction = attention direction</td><td>Attending to a location different from where you are looking; gaze does NOT tell you where attention is</td></tr>
+    <tr><td><strong>Example</strong></td><td>You look in the rearview mirror when a car honks → overt</td><td>Reading a screen while "listening" to background music without moving eyes</td></tr>
+    <tr><td><strong>Can be</strong></td><td>Bottom-up (stimulus-driven) or top-down (goal-driven)</td><td>Always covert by definition</td></tr>
+  </table>
+</div>
+
+<div class="card compare">
+  <span class="card-label">⚖ Compare: Voluntary vs. Reflexive Attention</span>
+  <ul>
+    <li><strong>Voluntary attention</strong> — goal-directed; you choose where to attend (e.g., reading, solving a problem). Top-down.</li>
+    <li><strong>Reflexive attention</strong> — involuntary; a stimulus captures your attention automatically, even against your goals. Bottom-up. (e.g., a loud bang while you're reading → you look up).</li>
+  </ul>
+  <p><strong>Attentional capture</strong> is the reflexive, involuntary drawing of attention by a salient stimulus (bright flash, sudden motion, your name being called).</p>
+</div>
+
+<h4 class="subtopic">Multiple Object Tracking (Pylyshyn & Storm, 1988)</h4>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Multiple Object Tracking</span>
+  <p>Participants tracked several "target" balls among identical balls, all moving randomly. Results: Most people can track about 3–4 objects simultaneously, suggesting a limited but non-singular attentional window. Beyond ~4, accuracy drops significantly.</p>
+</div>
+
+<h4 class="subtopic">Feature-Based, Object-Based, Spatial, and Temporal Attention</h4>
+
+<ul>
+  <li><strong>Feature-based attention:</strong> Directing attention to a feature (e.g., "attend to all red things" across the entire visual field)</li>
+  <li><strong>Object-based attention:</strong> Attending to an entire object as a perceptual unit (even if parts of it are irrelevant)</li>
+  <li><strong>Spatial attention:</strong> Attending to a location in space, even before anything appears there (anticipatory)</li>
+  <li><strong>Temporal attention:</strong> Attending to a specific point in time (e.g., waiting for a specific moment to respond)</li>
+</ul>
+
+<h3 class="topic">How Fast is Attention? — The RSVP Paradigm</h3>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Potter's RSVP Task (1976)</span>
+  <p><strong>Who:</strong> Molly Potter</p>
+  <p><strong>Core question:</strong> How fast can we process information?</p>
+  <p><strong>Method:</strong> Rapid Serial Visual Presentation (RSVP) — images shown in rapid sequence. Three conditions:</p>
+  <ol>
+    <li><strong>Recognition (whole report):</strong> Remember all images, tested on one afterward</li>
+    <li><strong>Name detection (post-test):</strong> Shown an image in advance, detect when you see it in the stream</li>
+    <li><strong>Picture detection (pre-cue):</strong> Given a category label (e.g., "ocean"), report when you see a member</li>
+  </ol>
+  <p><strong>Results:</strong></p>
+  <ul>
+    <li>At 1 fps: all three tasks work well</li>
+    <li>At 4–8 fps: Recognition (memory) degrades significantly</li>
+    <li>Detection tasks remain relatively good even at fast speeds</li>
+  </ul>
+  <p><strong>Conclusion:</strong> There are temporal limits on information processing; detection is faster/easier than recognition.</p>
+</div>
+
+<h3 class="topic">Attentional Blink</h3>
+
+<div class="definition">
+  <strong>Attentional Blink (AB):</strong> After successfully identifying a target (T1) in a rapid stream of stimuli, there is a ~200–500 ms window during which a second target (T2) is very difficult to detect. The attentional system is busy processing T1, creating a "blink" for T2.
+</div>
+
+<p><strong>Why it matters:</strong> Shows that attention needs a resetting/recovery period before another item can be brought to conscious awareness. Demonstrates that attention is not instantaneous — it takes time to process each selected item.</p>
+
+<p><strong>Exam note:</strong> In the AB task: Task 1 (T1) = identify the white letter; Task 2 (T2) = was an "X" present? If you get T1 right, you're likely to miss T2 if it appears within ~500 ms.</p>
+
+<h3 class="topic">Models of Selective Attention</h3>
+
+<div class="card compare">
+  <span class="card-label">⚖ Compare: Early vs. Late Selection vs. Attenuation</span>
+  <table>
+    <tr><th></th><th>Broadbent's Early Selection (1959)</th><th>Late Selection</th><th>Treisman's Attenuation Model (1964)</th></tr>
+    <tr><td><strong>Where is the filter?</strong></td><td>Early — before recognition/meaning is processed</td><td>Late — after ALL stimuli are fully recognized</td><td>Middle — unattended information is attenuated (weakened) but not blocked</td></tr>
+    <tr><td><strong>What gets through?</strong></td><td>Only attended stimuli; unattended is completely blocked</td><td>Everything is processed; attention selects after recognition</td><td>Attended gets full processing; unattended is dampened; meaningful items (own name) can still break through</td></tr>
+    <tr><td><strong>Analogy</strong></td><td>An absolute bouncer — all-or-nothing gating</td><td>Everything gets in; bouncer acts after the fact</td><td>A volume knob — turns down unattended, but doesn't cut the signal</td></tr>
+    <tr><td><strong>Evidence against</strong></td><td>Cocktail party effect — you notice your name even in unattended channel (semantic info getting through)</td><td>Not all unattended info is processed; some things truly aren't detected</td><td>Currently the most accepted view</td></tr>
+  </table>
+</div>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Cherry (1953) — Dichotic Listening</span>
+  <p><strong>Method:</strong> Participants wore headphones; different audio streams played to each ear. They "shadowed" (repeated aloud) what was in one ear while ignoring the other.</p>
+  <p><strong>Result:</strong> Could not report much content from the ignored ear — but could notice physical properties (change to a tone, gender of speaker).</p>
+  <p><strong>Used to support:</strong> Early selection (Broadbent) — only physical properties, not meaning, get through the filter.</p>
+</div>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Moray (1959) — The Cocktail Party Effect</span>
+  <p><strong>Method:</strong> Dichotic listening task. In the ignored channel: either "You can stop now" OR "[participant's name], you can stop now."</p>
+  <p><strong>Result:</strong> Without name: only 6% stopped. With own name: 33% stopped.</p>
+  <p><strong>Conclusion:</strong> Some semantic information (your own name) gets through even from unattended channels — this DISPROVES strict early selection. But it's not everything, so late selection isn't quite right either. Treisman's attenuation model best accounts for this: your name has a LOWER THRESHOLD for awareness, so even an attenuated signal can activate it.</p>
+</div>
+
+<h3 class="topic">Visual Search: Feature vs. Conjunction Search</h3>
+
+<div class="card compare">
+  <span class="card-label">⚖ Compare: Feature Search vs. Conjunction Search</span>
+  <table>
+    <tr><th></th><th>Feature Search</th><th>Conjunction Search</th></tr>
+    <tr><td><strong>Target defined by</strong></td><td>Single feature (e.g., the only red item among blue items)</td><td>Combination of features (e.g., red AND vertical, among red horizontal and blue vertical)</td></tr>
+    <tr><td><strong>Search type</strong></td><td>Parallel processing — all items processed simultaneously</td><td>Serial processing — items processed one at a time</td></tr>
+    <tr><td><strong>Pop-out?</strong></td><td>Yes — target "pops out," regardless of number of distractors</td><td>No — must search item by item</td></tr>
+    <tr><td><strong>Effect of set size on RT?</strong></td><td>NO effect — RT is flat regardless of how many items</td><td>YES — RT increases linearly with number of items</td></tr>
+    <tr><td><strong>Target absent trials?</strong></td><td>Same RT as target-present (no effect of set size)</td><td>Slower than target-present (must search ~half the items on average to conclude absent)</td></tr>
+  </table>
+</div>
+
+<h4 class="subtopic">Feature Integration Theory (FIT) — Treisman (1980)</h4>
+
+<div class="definition">
+  <strong>Feature Integration Theory:</strong> Attention is what <em>binds</em> separate features (colour, orientation, size, etc.) into coherent objects.
+  <ul>
+    <li>Feature search doesn't require binding — a single feature pops out pre-attentively</li>
+    <li>Conjunction search REQUIRES attention to bind features — you need to know that THIS red and THIS vertical are on the SAME object</li>
+  </ul>
+</div>
+
+<div class="card exam-tip">
+  <span class="card-label">🎯 Exam Trap</span>
+  In a feature search for a red item among blue items: set size doesn't matter. Students often think "more items = more searching" — but this is only true for conjunction search. Feature search is completely parallel — the target pops out instantly regardless of crowd size.
+</div>
+
+<h3 class="topic">Attention and Conscious Awareness</h3>
+
+<div class="card compare">
+  <span class="card-label">⚖ Compare: Inattentional Blindness vs. Change Blindness</span>
+  <table>
+    <tr><th></th><th>Inattentional Blindness</th><th>Change Blindness</th></tr>
+    <tr><td><strong>Definition</strong></td><td>Failing to notice an unexpected item in your visual field when attention is occupied</td><td>Failing to notice a substantial change from one view to another</td></tr>
+    <tr><td><strong>Key condition</strong></td><td>Occurs even when the unnoticed item appears right where you are looking</td><td>Occurs when a brief disruption (cut, flicker, blink) interrupts active comparison</td></tr>
+    <tr><td><strong>Classic example</strong></td><td>The gorilla experiment — counting basketball passes, missing the gorilla</td><td>The door study — person you're talking to is replaced by a different person</td></tr>
+    <tr><td><strong>Why it happens</strong></td><td>Attention is fully allocated to the counting task; unexpected stimuli are not selected</td><td>We don't continuously compare views; memory for detail is poor across disruptions</td></tr>
+  </table>
+</div>
+
+<div class="mcq-section">
+  <h3>🎯 Week 3 Practice MCQs</h3>
+
+  <div class="mcq-q">
+    <p>1. A cyclist rapidly navigates tree roots and other hazards along a path without needing to consciously attend to each individually. In terms of information processing, this is best described as:</p>
+    <ul class="mcq-options">
+      <li>a) Serial processing only</li>
+      <li>b) Conjunction search across objects</li>
+      <li>c) Purely overt attention</li>
+      <li class="correct">d) Parallel processing — features pop out and can be processed simultaneously ✓</li>
+      <li>e) Attentional blink compensation</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>2. In a visual search for a target defined by color AND orientation (e.g., a red vertical line among red horizontal and blue vertical lines), what happens when you add more distractor items?</p>
+    <ul class="mcq-options">
+      <li>a) RT stays flat because the target will pop out</li>
+      <li class="correct">b) RT increases linearly because serial processing is required ✓</li>
+      <li>c) RT decreases because more context helps identification</li>
+      <li>d) RT is only affected on target-absent trials</li>
+      <li>e) RT increases but only up to 4 items</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>3. You're reading in a library when someone across the room whispers your name. You hear it clearly. This is best explained by:</p>
+    <ul class="mcq-options">
+      <li>a) Late selection — all stimuli were fully processed before selection</li>
+      <li>b) Early selection — physical features of your name are unique</li>
+      <li class="correct">c) Treisman's attenuation model — unattended stimuli are dampened but meaningful stimuli have a lower threshold for awareness ✓</li>
+      <li>d) Change blindness — attention shifted reflexively</li>
+      <li>e) Feature integration — binding sound to meaning</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>4. The attentional blink demonstrates that:</p>
+    <ul class="mcq-options">
+      <li>a) We cannot process more than one item per second</li>
+      <li>b) Detection is impossible when a target follows within 100 ms</li>
+      <li class="correct">c) Attention requires a recovery/reset period after identifying a target before another can be brought to awareness ✓</li>
+      <li>d) RSVP tasks exhaust working memory capacity</li>
+      <li>e) Parallel processing is disrupted by emotional stimuli</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>5. According to Feature Integration Theory (FIT), what is the key role of attention in visual processing?</p>
+    <ul class="mcq-options">
+      <li>a) To increase the speed of parallel processing</li>
+      <li class="correct">b) To bind separately processed features together into unified objects ✓</li>
+      <li>c) To filter incoming sensory data based on physical properties</li>
+      <li>d) To enable serial processing of each object individually</li>
+      <li>e) To transfer visual information from sensory memory to STM</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>6. Broadbent's filter model is an EARLY selection model. Which finding most directly challenges it?</p>
+    <ul class="mcq-options">
+      <li>a) People can track multiple objects simultaneously</li>
+      <li b>b) Reaction times in feature search are unaffected by set size</li>
+      <li class="correct">c) Moray found that hearing your own name in an unattended channel makes you stop — showing semantic processing of unattended stimuli ✓</li>
+      <li>d) Attentional blink lasts approximately 500 ms</li>
+      <li>e) Change blindness occurs across brief visual disruptions</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════ -->
+<h2 class="week-header" id="w4">WEEK 4 — Cognitive Control; Short-Term and Working Memory</h2>
+
+<h3 class="topic">Cognitive (Executive) Control</h3>
+
+<div class="definition">
+  <strong>Cognitive control (executive control):</strong> The set of mechanisms that allow us to organize thoughts and execute behaviours to align with our internal goals. Involves planning, deciding, selecting behaviours, and coordinating multiple tasks simultaneously.
+</div>
+
+<h4 class="subtopic">Multitasking: Cognitive Load and Overlap</h4>
+
+<p>Two factors determine how difficult multitasking is:</p>
+<ul>
+  <li><strong>Cognitive load</strong> — how demanding each task is. Low-load + low-load = possible (walking + listening to music). High-load + anything = problematic (driving + texting).</li>
+  <li><strong>Cognitive overlap</strong> — how much the tasks compete for the same cognitive resources. Driving + texting = HIGH overlap (both visual-spatial). Driving + talking = LOWER overlap (one visual, one auditory). But talking is still dangerous due to cognitive load.</li>
+</ul>
+
+<div class="card exam-tip">
+  <span class="card-label">🎯 Practice Question Answer Explained</span>
+  Ranking from highest to lowest cognitive load: (d) Driving + talking to someone on speakerphone &gt; (e) [same], (c) Driving + pop music &gt; (b) Studying + pop music &gt; (a) Studying + lo-fi. The practice question answer is <strong>d, e, b, c, a</strong> — this requires combining load (driving &gt; studying &gt; walking) with overlap (talking/texting &gt; music).
+</div>
+
+<h4 class="subtopic">Automatic vs. Controlled Processing</h4>
+
+<div class="card compare">
+  <span class="card-label">⚖ Compare</span>
+  <ul>
+    <li><strong>Automatic processes</strong> — require minimal cognitive effort; fast, parallel; hard to suppress (e.g., reading words you see, recognizing familiar faces). This is why inhibition of automatic processes is harder.</li>
+    <li><strong>Controlled processes</strong> — deliberate, effortful, require attention; slower, serial (e.g., mental arithmetic, learning a new skill).</li>
+  </ul>
+</div>
+
+<h4 class="subtopic">Stroop Interference</h4>
+
+<div class="definition">
+  <strong>Stroop interference:</strong> When word meaning and ink colour conflict (e.g., the word "BLUE" printed in red ink), it takes longer to name the ink colour than when they are congruent. Reading is so automatic that you cannot suppress it, and the semantic meaning of the word interferes with the colour-naming task.
+</div>
+
+<p><strong>Why:</strong> Reading is highly automatized, so the word's meaning activates automatically and conflicts with (inhibits) your goal of naming the colour. Inhibition of automatic processes is harder.</p>
+
+<div class="card exam-tip">
+  <span class="card-label">🎯 Exam Trap</span>
+  Reading a huge billboard you don't want to read (while driving) is the hardest to inhibit — because reading is automatic. Brushing teeth, whistling, and texting are more deliberate/controlled and can be inhibited.
+</div>
+
+<h4 class="subtopic">Task Switching and the Task-Switch Cost</h4>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Letter/Digit Task (Monsell, 2003)</span>
+  <p><strong>Method:</strong> Target appears in one of four quadrants, cycling predictably. Top quadrants = letter task ("vowel or consonant?"); bottom quadrants = digit task ("odd or even?"). Some trials switch tasks, some don't.</p>
+  <p><strong>Result:</strong> RT is significantly slower on switch trials than non-switch trials — this is the <strong>task-switch cost</strong>.</p>
+  <p><strong>Preparation effect:</strong> With more time between trials, the cost is reduced (but never eliminated). Even with long delays, some switch cost always remains.</p>
+  <p><strong>Implication:</strong> Any task switching, even with preparation, costs accuracy and efficiency. This is why multitasking is suboptimal.</p>
+</div>
+
+<h3 class="topic">What is Memory?</h3>
+
+<p>Memory involves three basic processes:</p>
+<ul>
+  <li><strong>Encoding</strong> — storing information in memory for later access</li>
+  <li><strong>Storage</strong> — retaining information over time</li>
+  <li><strong>Retrieval</strong> — accessing stored memories when needed</li>
+</ul>
+
+<h3 class="topic">The Modal Model of Memory (Atkinson & Shiffrin, 1968)</h3>
+
+<div class="card compare">
+  <span class="card-label">⚖ Three-Stage Model</span>
+  <table>
+    <tr><th>Stage</th><th>Capacity</th><th>Duration</th><th>Vulnerability</th></tr>
+    <tr><td><strong>Sensory Memory</strong></td><td>Large — almost everything</td><td>Very brief (~few hundred ms)</td><td>Highly susceptible to interference (masking)</td></tr>
+    <tr><td><strong>Short-Term Memory (STM/WM)</strong></td><td>Limited (~7 ± 2 chunks)</td><td>Up to ~30 seconds without rehearsal</td><td>Robust if being actively maintained; affected by irrelevant tasks (recency effect eliminated by filler tasks)</td></tr>
+    <tr><td><strong>Long-Term Memory (LTM)</strong></td><td>Vast</td><td>Potentially lifetime</td><td>Requires proper encoding; affected by interference</td></tr>
+  </table>
+  <p><strong>Key process: Rehearsal</strong> — repeating/cycling through STM contents prevents loss; enables transfer to LTM. Transfer = moving from STM to LTM. Retrieval = moving from LTM back to STM (making it conscious).</p>
+</div>
+
+<h4 class="subtopic">Sperling's Whole/Partial Report Task (1960)</h4>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Sperling (1960) — Sensory Memory</span>
+  <p><strong>Stimuli:</strong> 3×4 grid of letters (e.g., SXRT / LMZP / BNWK) briefly presented, then a mask could follow.</p>
+  <p><strong>Conditions:</strong></p>
+  <ul>
+    <li><strong>Whole report:</strong> Report all letters → only ~30% reported (capacity of STM)</li>
+    <li><strong>Partial report (immediate):</strong> Tone played immediately after → report just one row → ~80% correct</li>
+    <li><strong>Partial report (delayed):</strong> Tone delayed → accuracy falls monotonically</li>
+    <li><strong>Mask condition:</strong> Mask presented after stimuli, before tone → as bad as whole report</li>
+  </ul>
+  <p><strong>Conclusions:</strong></p>
+  <ul>
+    <li>Sensory (iconic) memory has <em>large capacity</em> — almost everything is initially stored</li>
+    <li>It decays <em>rapidly</em> — information inaccessible within a few hundred milliseconds</li>
+    <li>It is <em>susceptible to interference</em> — a mask destroys it; STM is NOT susceptible to interference</li>
+    <li>STM has limited capacity — whole report shows only ~30% of 12 letters can be held</li>
+  </ul>
+</div>
+
+<h4 class="subtopic">Serial Position Effects (Glanzer & Cunitz, 1966)</h4>
+
+<p>In a free recall task, participants reliably show two memory advantages:</p>
+
+<div class="card compare">
+  <span class="card-label">⚖ Compare: Primacy vs. Recency Effect</span>
+  <table>
+    <tr><th></th><th>Primacy Effect</th><th>Recency Effect</th></tr>
+    <tr><td><strong>What it is</strong></td><td>Better recall for items from the BEGINNING of a list</td><td>Better recall for items from the END of a list</td></tr>
+    <tr><td><strong>Why it happens</strong></td><td>Early items receive MORE rehearsal — they had time to be rehearsed before the next items arrived, enabling transfer to LTM</td><td>Recent items are still in STM at the time of recall</td></tr>
+    <tr><td><strong>Memory system</strong></td><td>LTM — items were transferred via rehearsal</td><td>STM — items are currently active</td></tr>
+    <tr><td><strong>Affected by…</strong></td><td>Presentation speed — slower = more rehearsal for early items = stronger primacy</td><td>Filler tasks — doing an irrelevant task before recall fills STM with irrelevant info, eliminating the recency advantage</td></tr>
+  </table>
+</div>
+
+<div class="card exam-tip">
+  <span class="card-label">🎯 Exam Trap</span>
+  <strong>Changing presentation speed affects PRIMACY but NOT recency.</strong> Primacy = LTM, affected by how much time you had to rehearse early items. Recency = STM, unaffected by speed — the last few items are just always in STM. But a FILLER TASK before recall kills recency (displaces STM contents) without affecting primacy (LTM is stable). This is a very common exam question.
+</div>
+
+<h3 class="topic">Amnesias and Their Implications for the Modal Model</h3>
+
+<div class="card compare">
+  <span class="card-label">⚖ Compare: Key Amnesia Cases</span>
+  <table>
+    <tr><th>Patient</th><th>Condition</th><th>What's Lost</th><th>What's Intact</th><th>Implication for Modal Model</th></tr>
+    <tr><td><strong>Patient HM</strong></td><td>Anterograde amnesia (hippocampus removed 1953)</td><td>Ability to form NEW declarative memories (cannot encode new facts/episodes into LTM)</td><td>Pre-surgery LTM; functional STM; procedural learning (motor skills, conditioning, priming)</td><td>STM → LTM transfer requires hippocampus. STM ≠ LTM.</td></tr>
+    <tr><td><strong>Clive Wearing</strong></td><td>Anterograde + severe retrograde amnesia (encephalitis)</td><td>Declarative memory (semantic + episodic); can't name foods, musical pieces</td><td>Procedural memory (can still play piano, conduct choir); emotional memory (loves wife)</td><td>Procedural and emotional memory = separate from declarative LTM</td></tr>
+    <tr><td><strong>Patient KF</strong></td><td>WM deficit from closed head injury</td><td>Working memory (digit span of 1!)</td><td>Can form new LTMs from short stories and word lists (over repeated presentations)</td><td><strong>BREAKS the modal model</strong>: If STM is required for LTM transfer (via rehearsal), how can KF learn without functional STM? Suggests STM and LTM can be partially dissociated.</td></tr>
+  </table>
+</div>
+
+<div class="card exam-tip">
+  <span class="card-label">🎯 Key Distinction</span>
+  <strong>Anterograde amnesia</strong> = loss of ability to form NEW memories AFTER the incident (can't form new LTM). Patient HM.<br>
+  <strong>Retrograde amnesia</strong> = loss of memories that existed BEFORE the incident. Clive Wearing.<br>
+  Practice question answer: (e) — memories before injury lost = retrograde; memories after = anterograde.
+</div>
+
+<h3 class="topic">Baddeley's Working Memory Model</h3>
+
+<div class="definition">
+  <strong>Working Memory (Baddeley):</strong> A cognitive system that maintains information "online" (available for immediate processing). NOT just passive storage — it actively manipulates, integrates, and works with information.
+</div>
+
+<div class="card compare">
+  <span class="card-label">⚖ Baddeley's 4 Components</span>
+  <table>
+    <tr><th>Component</th><th>What it does</th><th>What it stores</th></tr>
+    <tr><td><strong>Central Executive</strong></td><td>Master controller — directs attention, coordinates the other buffers, manipulates information. Operates on the phonological and visuospatial buffers.</td><td>No dedicated storage — it's a processing/control system</td></tr>
+    <tr><td><strong>Phonological Buffer (loop)</strong></td><td>Stores verbal/phonological information via vocal or sub-vocal rehearsal</td><td>Verbal/phonological information (words, numbers, speech)</td></tr>
+    <tr><td><strong>Visuospatial Buffer (sketchpad)</strong></td><td>Stores visual and spatial information for short periods</td><td>Visual images, spatial layouts, mental rotation</td></tr>
+    <tr><td><strong>Episodic Buffer</strong></td><td>Multimodal integration — combines information from phonological buffer, visuospatial buffer, AND long-term memory into a unified episodic representation ("mental snapshot")</td><td>Integrated multi-source representations</td></tr>
+  </table>
+</div>
+
+<div class="card exam-tip">
+  <span class="card-label">🎯 Exam Trap: Modal Model WM vs. Baddeley's WM</span>
+  In the Modal Model, "short-term memory" and "working memory" are used interchangeably — STM = WM. But Baddeley's model separates them: WM is a complex, multi-component active system, not just a passive buffer. Modern usage uses "working memory" to mean Baddeley's model. The episodic buffer was added later (2000) and integrates LTM information — so it bridges WM and LTM. The correct exam answer for Baddeley's model: both visuospatial buffer AND phonological buffer feed into both the central executive AND the episodic buffer.
+</div>
+
+<h4 class="subtopic">Phonological Buffer — Evidence from Manipulations</h4>
+
+<ol>
+  <li><strong>Phonological similarity effect:</strong> Phonologically similar letters (B, C, P, T, V — they rhyme) are harder to keep distinct in working memory than dissimilar ones (B, K, X, V, Y). This doesn't happen for semantically similar words — proving the buffer stores sound, not meaning.</li>
+  <li><strong>Articulatory suppression:</strong> Repeating an irrelevant word (e.g., "the, the, the...") while trying to hold items in WM impairs recall — you're blocking the rehearsal mechanism of the phonological loop.</li>
+  <li><strong>Word length effect:</strong> More short-to-pronounce words can be held (cat, dog, bat) than long-to-pronounce words (harpoon, epistemological) — because rehearsal is limited by articulation time.</li>
+</ol>
+
+<h4 class="subtopic">Visual Working Memory (vSTM) Capacity</h4>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Luck & Vogel (1997) — Change Detection</span>
+  <p><strong>Method:</strong> Show an array of colored squares briefly (150ms), then a 1-second blank, then show one square — is it the same or different color? Set size varies from 1–8 items.</p>
+  <p><strong>Result:</strong> Accuracy remains high up to 3–4 items, then drops sharply. The capacity formula gives K ≈ 3–4 objects on average.</p>
+  <p><strong>Population data (Fukuda et al., 2010):</strong> VWM capacity predicts fluid intelligence (r² = .18) — higher K = higher fluid intelligence.</p>
+</div>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Alvarez & Cavanagh (2004) — Object Complexity and vSTM</span>
+  <p><strong>Question:</strong> Does the complexity of objects affect how many can be held in vSTM?</p>
+  <p><strong>Method:</strong> Change detection with different stimulus classes (colours, letters, line drawings, random polygons, cubes, Chinese characters) varying in complexity (measured by visual search speed).</p>
+  <p><strong>Result:</strong> More complex objects led to lower capacity — participants could hold fewer complex objects than simple ones. Object complexity predicted vSTM capacity.</p>
+  <p><strong>Why Snodgrass line drawings were easy:</strong> They are simple, distinct, and easily discriminable — their different features make them quick to search and encode, raising effective capacity.</p>
+</div>
+
+<div class="mcq-section">
+  <h3>🎯 Week 4 Practice MCQs</h3>
+
+  <div class="mcq-q">
+    <p>1. In Sperling's partial report task, the monotonic decline in accuracy as the tone is delayed proves:</p>
+    <ul class="mcq-options">
+      <li>a) Short-term memory capacity is exactly 4 items</li>
+      <li class="correct">b) Sensory (iconic) memory decays rapidly — information becomes inaccessible within hundreds of milliseconds ✓</li>
+      <li>c) Long-term memory encoding occurs within 200 ms</li>
+      <li>d) Masks damage long-term memory</li>
+      <li>e) Whole report is limited by attention, not memory</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>2. If you present a word list to participants and ask them to recall it, then repeat the task after inserting a distractor counting task between list presentation and recall, what happens?</p>
+    <ul class="mcq-options">
+      <li>a) Both primacy and recency effects disappear</li>
+      <li>b) Only the primacy effect is eliminated</li>
+      <li class="correct">c) Only the recency effect is eliminated ✓</li>
+      <li>d) Neither effect is affected</li>
+      <li>e) Recency is enhanced because the distractor task creates spacing</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>3. Patient KF's case is theoretically important because:</p>
+    <ul class="mcq-options">
+      <li>a) He showed that STM and LTM are completely independent systems</li>
+      <li class="correct">b) He challenged the Modal Model — he could form new LTMs despite severely impaired STM, suggesting LTM transfer doesn't absolutely require functional STM ✓</li>
+      <li>c) He showed that working memory depends entirely on the hippocampus</li>
+      <li>d) He demonstrated that recency effects depend on LTM</li>
+      <li>e) He proved that phonological similarity impairs working memory</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>4. According to Baddeley's Working Memory model, the episodic buffer's unique role is to:</p>
+    <ul class="mcq-options">
+      <li>a) Store only phonological information</li>
+      <li>b) Control attention and cognitive resources</li>
+      <li class="correct">c) Integrate information from multiple sources (visuospatial, phonological, LTM) into a unified episodic representation ✓</li>
+      <li>d) Transfer information from STM to LTM via rehearsal</li>
+      <li>e) Suppress irrelevant information from the phonological loop</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>5. You are trying to memorize a list of items: "bat, cat, sat, pat, fat." Compared to memorizing "rap, dog, shot, tree, run," the first list should be:</p>
+    <ul class="mcq-options">
+      <li>a) Easier, because rhyming words are more meaningful</li>
+      <li class="correct">b) Harder to keep distinct in working memory because phonologically similar items are more easily confused in the phonological buffer ✓</li>
+      <li>c) Easier, because the phonological loop is specialized for rhyming patterns</li>
+      <li>d) Equivalent in difficulty because meaning doesn't affect the phonological buffer</li>
+      <li>e) Harder because articulatory suppression applies to rhyming words</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>6. Stroop interference demonstrates primarily that:</p>
+    <ul class="mcq-options">
+      <li>a) Reading is a slow, deliberate process</li>
+      <li>b) Colour perception requires attention</li>
+      <li class="correct">c) Reading is automatized to the point where its output (word meaning) cannot be suppressed even when irrelevant to the task ✓</li>
+      <li>d) The central executive cannot manage competing tasks</li>
+      <li>e) Conjunction search is required for mixed colour-word stimuli</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════ -->
+<h2 class="week-header" id="w5">WEEK 5 — Long-Term Memory, Part I: Encoding & Retrieval</h2>
+
+<h3 class="topic">How Does Information Get Into LTM?</h3>
+
+<h4 class="subtopic">Maintenance Rehearsal — Why it's Not Enough</h4>
+
+<div class="definition">
+  <strong>Maintenance rehearsal:</strong> Repeating information to keep it active in STM (rote memorization). E.g., repeating a phone number over and over. Often what students mean by "studying hard."
+</div>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Craik & Watkins (1973) — Maintenance Rehearsal</span>
+  <p><strong>Task:</strong> Participants kept rehearsing the most recent "B word" they heard in a list. The lag between B words varied (how long a word stayed in the rehearsal loop). Surprise recall test at the end.</p>
+  <p><strong>Result:</strong> Longer rehearsal of a word (larger lag) did NOT improve recall on the surprise test.</p>
+  <p><strong>Conclusion:</strong> Maintenance rehearsal alone does NOT improve long-term memory encoding. Simply repeating something more doesn't make it stick better — the quality of encoding matters.</p>
+</div>
+
+<h4 class="subtopic">Levels of Processing and Elaborative Rehearsal</h4>
+
+<div class="definition">
+  <strong>Elaborative rehearsal:</strong> Processing information by connecting it to existing meaning, personal experiences, and semantic networks — "deep processing." Contrasts with maintenance rehearsal's shallow, rote repetition.
+</div>
+
+<div class="card compare">
+  <span class="card-label">⚖ Levels of Processing</span>
+  <table>
+    <tr><th>Level</th><th>Type of Processing</th><th>Example task</th><th>LTM recall</th></tr>
+    <tr><td><strong>Shallow</strong></td><td>Structural/perceptual features (font, case)</td><td>"Are these two words in the same font?" (CAT — bunny)</td><td>Worst</td></tr>
+    <tr><td><strong>Intermediate</strong></td><td>Sound-based (phonological)</td><td>"Do these words rhyme?" (BALL — tall)</td><td>Medium</td></tr>
+    <tr><td><strong>Deep</strong></td><td>Semantic/meaningful (meaning, associations)</td><td>"Are these words synonyms?" (CAR — automobile)</td><td>Best</td></tr>
+  </table>
+  <p><strong>Key point:</strong> Deeper processing = better LTM recall, regardless of intent (incidental vs. intentional learning). If you process deeply without intending to remember, you'll still remember better than if you process shallowly while intending to remember.</p>
+</div>
+
+<h4 class="subtopic">Generation Effect (Slamecka & Graf, 1978)</h4>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Generation Effect</span>
+  <p><strong>Method:</strong> Two conditions — Generate condition (given "Hot - C____" and must generate the antonym "Cold") vs. Read condition (given "Hot - Cold" and just read it).</p>
+  <p><strong>Result:</strong> Recall for generated words &gt; recall for read words.</p>
+  <p><strong>Why:</strong> Generating requires deep semantic processing — you must access the meaning and produce a related concept, which creates stronger memory traces.</p>
+</div>
+
+<h4 class="subtopic">Summarization (Bretzing & Kulhavy, 1979)</h4>
+
+<p><strong>Best to worst study conditions (from best recall to worst):</strong></p>
+<ol>
+  <li><strong>Summarization</strong> — synthesizing information in your own words (deep processing)</li>
+  <li><strong>Note-taking</strong></li>
+  <li><strong>Verbatim copying</strong></li>
+  <li><strong>Letter search</strong></li>
+  <li><strong>Control</strong></li>
+</ol>
+<p>Summarization = deep processing = best learning performance, even at delayed testing. This is why taking notes by hand (conceptual capture) beats transcription.</p>
+
+<h4 class="subtopic">Mnemonics</h4>
+
+<table>
+  <tr><th>Mnemonic</th><th>How it works</th><th>Example</th></tr>
+  <tr><td><strong>First-letter mnemonics</strong></td><td>Create a word/sentence from first letters of items to remember</td><td>ROY G BIV for rainbow colors</td></tr>
+  <tr><td><strong>Peg-word system</strong></td><td>Associate items with a pre-learned system ("one is a bun, two is a shoe..."); hang new items on existing "pegs"</td><td>Remember item 3 = tree + new item you need to recall</td></tr>
+  <tr><td><strong>Journey technique</strong></td><td>Mentally travel through a familiar route, placing items along the way</td><td>Walk from home to school, imagining items at each landmark</td></tr>
+  <tr><td><strong>Method of loci (mental loci)</strong></td><td>Associate items with specific locations in a well-known familiar space</td><td>Imagine items scattered around your bedroom</td></tr>
+</table>
+
+<p><strong>Principles of good mnemonics (Three principles):</strong></p>
+<ol>
+  <li><strong>Minimize interference</strong> — don't multitask while studying</li>
+  <li><strong>Exploit pre-existing information</strong> — link new to known</li>
+  <li><strong>Use imagery</strong> — vivid, memorable images enhance encoding</li>
+</ol>
+
+<h4 class="subtopic">Spacing Effect</h4>
+
+<div class="definition">
+  <strong>Spacing effect:</strong> Information is better retained when encoded in multiple short sessions spread out over time (spaced practice) compared to a single long session (massed practice).
+</div>
+
+<p><strong>Why:</strong> Spaced sessions allow for forgetting and re-encoding, which strengthens the memory trace. Massed practice (cramming) leads to quick forgetting.</p>
+
+<p><strong>Optimal spacing:</strong> As the retention interval (time until you need to recall) increases, the optimal study gap also increases. Studying the night before an exam is far less effective than spreading study over weeks — this is the practical implication from Cepeda et al. (2008).</p>
+
+<h3 class="topic">How Do We Retrieve from LTM?</h3>
+
+<h4 class="subtopic">Encoding Specificity</h4>
+
+<div class="definition">
+  <strong>Encoding specificity:</strong> Memories are encoded together with the context in which they were learned. Retrieval is better when the retrieval context matches the encoding context.
+</div>
+
+<h4 class="subtopic">Context-Dependent and State-Dependent Memory</h4>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Godden & Baddeley (1975) — Context Dependence</span>
+  <p><strong>Method:</strong> Divers learned word lists either underwater or on land, then recalled either in the same or different environment.</p>
+  <p><strong>Result:</strong> Better recall when encoding and retrieval contexts matched (underwater-underwater or land-land). Context reinstatement aids memory.</p>
+</div>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: State-Dependent Memory</span>
+  <p><strong>Eich & Metcalfe (1989):</strong> Mood induced with music (happy/sad) during study; same or different mood at recall. <strong>Result:</strong> Matched mood states (H/H, S/S) produced better recall than mismatched (H/S, S/H). AND: Generate &gt; Read condition regardless of mood.</p>
+  <p><strong>Goodwin et al. (1969):</strong> Vodka study — information encoded while drunk is better recalled while drunk (state/intoxicated–intoxicated &gt; sober).</p>
+  <p><strong>Eich et al. (1975):</strong> Marijuana study — same pattern: M/M and T/T &gt; M/T and T/M.</p>
+</div>
+
+<div class="card exam-tip">
+  <span class="card-label">🎯 Exam Trap</span>
+  You don't need to memorize the specific names (Godden & Baddeley, etc.) for context/mood experiments — the key terms say so. But you DO need to know the relevant experiments and findings (context dependence, mood and substance states).
+</div>
+
+<div class="card exam-tip">
+  <span class="card-label">🎯 Flashbulb Memory Trap</span>
+  Practice question: Confidence is typically <strong>higher</strong> for flashbulb memories; accuracy is typically <strong>similar</strong> (NOT higher). We feel MORE confident in flashbulb memories, but they are not actually more accurate than other memories (Talarico & Rubin, 2013; Rimmele et al., 2011). Answer: (c).
+</div>
+
+<div class="mcq-section">
+  <h3>🎯 Week 5 Practice MCQs</h3>
+
+  <div class="mcq-q">
+    <p>1. A student studies her notes for 6 hours straight the night before an exam. Which principle does this violate, and what would be more effective?</p>
+    <ul class="mcq-options">
+      <li>a) Violates encoding specificity; she should study in the exam room</li>
+      <li class="correct">b) Violates the spacing effect; studying across multiple shorter sessions spread over days would produce better long-term retention ✓</li>
+      <li>c) Violates the generation effect; she should generate questions instead of reading</li>
+      <li>d) Violates maintenance rehearsal principles; she should repeat material more</li>
+      <li>e) Violates the context-dependent memory principle; she should match study context to test context</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>2. In the Craik & Watkins (1973) experiment, the key finding was that:</p>
+    <ul class="mcq-options">
+      <li>a) Longer rehearsal always leads to better LTM encoding</li>
+      <li class="correct">b) The DURATION of maintenance rehearsal does not improve LTM recall — quality of processing matters more than repetition time ✓</li>
+      <li>c) Rehearsal is not necessary for LTM transfer</li>
+      <li>d) Spaced rehearsal outperforms massed rehearsal at all retention intervals</li>
+      <li>e) Surprise recall tests produce better encoding than intentional recall</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>3. According to levels of processing, which of the following study strategies would produce the BEST LTM retention for a list of biology terms?</p>
+    <ul class="mcq-options">
+      <li>a) Reading each term aloud multiple times</li>
+      <li>b) Checking if each term has an even or odd number of letters</li>
+      <li class="correct">c) Creating a sentence using each term that links it to something you already know ✓</li>
+      <li>d) Copying each term out verbatim five times</li>
+      <li>e) Checking if each term rhymes with a familiar word</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>4. The generation effect shows that:</p>
+    <ul class="mcq-options">
+      <li>a) Generating words randomly improves recall over reading them</li>
+      <li class="correct">b) Generating the target word from a cue produces better memory than reading the same target, because generation requires deeper semantic processing ✓</li>
+      <li>c) Generating distractors improves memory for the targets by contrast</li>
+      <li>d) Reading generates better encoding because less cognitive effort is required</li>
+      <li>e) Memory is best when the generation task matches the retrieval task</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>5. Chunking improves working memory capacity because:</p>
+    <ul class="mcq-options">
+      <li>a) It increases the number of items that can be held in the phonological loop</li>
+      <li class="correct">b) It compresses multiple items into a single meaningful unit, allowing more information within the ~7±2 chunk limit ✓</li>
+      <li>c) It reduces the cognitive load of the central executive</li>
+      <li>d) It transfers information to LTM before short-term capacity is reached</li>
+      <li>e) It uses the visuospatial buffer rather than the phonological buffer</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════ -->
+<h2 class="week-header" id="w6">WEEK 6 — Long-Term Memory, Part II: Implementation & Structure</h2>
+
+<h3 class="topic">How LTM is Implemented in the Brain</h3>
+
+<h4 class="subtopic">The Hippocampal System and Distributed Code</h4>
+
+<div class="definition">
+  <strong>Hippocampal system:</strong> The medial temporal lobe, including the hippocampus — critical for forming new long-term memories. The hippocampus acts as an "indexer" that binds together distributed representations from multiple cortical areas.
+</div>
+
+<div class="definition">
+  <strong>Distributed code:</strong> When you have an experience, it is processed in multiple cortical areas simultaneously (visual areas process what you saw, auditory areas process what you heard, etc.). Memory leaves traces across ALL these areas — memory is distributed, not in a single location.
+</div>
+
+<div class="definition">
+  <strong>Reactivation:</strong> Remembering reactivates the same distributed records in the modality-specific brain regions that were active during initial encoding. Visual memories reactivate visual cortex; verbal memories reactivate language areas. Over time, as connections strengthen, <strong>direct reactivation</strong> occurs without hippocampal mediation.
+</div>
+
+<p><strong>Key implication:</strong> LTMs are NOT stored in the hippocampus — they are stored in the neocortex. The hippocampus is crucial for FORMING new memories and initially retrieving them, but not for long-term storage. This is why HM could recall old pre-surgery memories (stored in neocortex) but not form new ones (hippocampus removed).</p>
+
+<div class="card exam-tip">
+  <span class="card-label">🎯 Exam Trap: Where Are LTMs Stored?</span>
+  Practice question 1 (Week 6): "Which is FALSE?" Answer = (c) Long-term memories are stored in the hippocampus. This is FALSE — LTMs are stored in the NEOCORTEX. The hippocampus is required for new memory FORMATION, not storage.
+</div>
+
+<h4 class="subtopic">Consolidation</h4>
+
+<div class="definition">
+  <strong>Consolidation:</strong> The process by which new memories are transformed from a fragile state to a more permanent state. Takes time — interference during this window (retroactive interference) can disrupt the consolidating memory.
+</div>
+
+<div class="definition">
+  <strong>Long-term potentiation (LTP):</strong> A persistent increase in synaptic strength following repeated co-activation of a pre- and post-synaptic neuron. This is the cellular mechanism of memory — "neurons that fire together, wire together." Afforded by structural changes at the synapse (dendritic spine growth, etc.).
+</div>
+
+<div class="definition">
+  <strong>Retroactive interference:</strong> A task intervening between learning and recall interferes with memory for the learned material. Müller & Pilzecker (1900) showed this. Take BREAKS when studying — consolidation needs rest!
+</div>
+
+<h4 class="subtopic">Graded Memory Loss in Retrograde Amnesia</h4>
+
+<p>In retrograde amnesia, memory loss is typically <strong>graded</strong> — memories from just before the injury are lost, but older memories are retained. This makes sense because:</p>
+<ul>
+  <li>Older memories have had more time to consolidate — the hippocampus is no longer needed for retrieval</li>
+  <li>Recent memories are still dependent on the hippocampus and haven't yet undergone full cortical consolidation</li>
+</ul>
+
+<h3 class="topic">Divisions of Long-Term Memory</h3>
+
+<div class="card compare">
+  <span class="card-label">⚖ Explicit vs. Implicit Memory</span>
+  <table>
+    <tr><th></th><th>Explicit (Declarative) Memory</th><th>Implicit (Non-Declarative) Memory</th></tr>
+    <tr><td><strong>Consciousness</strong></td><td>Consciously accessible — can describe/report</td><td>Not consciously accessible — can't describe how you use it</td></tr>
+    <tr><td><strong>Subtypes</strong></td><td>Episodic + Semantic</td><td>Procedural + Priming + Statistical learning</td></tr>
+    <tr><td><strong>Affected in anterograde amnesia?</strong></td><td>YES — HM couldn't form new episodic/semantic memories</td><td>Relatively PRESERVED — HM could still learn motor skills, be primed, classically conditioned</td></tr>
+    <tr><td><strong>Test for</strong></td><td>Recall, recognition tasks with awareness of past experience</td><td>Tasks where prior exposure affects performance without conscious memory</td></tr>
+  </table>
+</div>
+
+<h4 class="subtopic">Episodic Memory</h4>
+
+<div class="definition">
+  <strong>Episodic memory:</strong> Memory for specific personal events and experiences, tied to time and place ("when" and "where"). E.g., the day you received your university acceptance letter.
+</div>
+
+<p><strong>Testing episodic memory:</strong></p>
+<ul>
+  <li><strong>Recall:</strong> Try to reproduce the memory from scratch</li>
+  <li><strong>Recognition:</strong> Determine whether a stimulus was encountered before</li>
+</ul>
+
+<p><strong>Confidence in episodic memory:</strong></p>
+<ul>
+  <li><strong>Recollection:</strong> "I remember this clearly" — high confidence; requires source memory (knowing WHEN, WHERE, HOW you acquired the information)</li>
+  <li><strong>Familiarity:</strong> "This seems familiar but I can't place it" — variable confidence; NO source memory</li>
+  <li><strong>Butcher-in-the-bus phenomenon:</strong> Recognizing someone (familiarity) but unable to place them (no source memory)</li>
+</ul>
+
+<h4 class="subtopic">Semantic Memory</h4>
+
+<div class="definition">
+  <strong>Semantic memory:</strong> General world knowledge and facts not tied to a specific personal experience. E.g., "Toronto is the capital of Ontario." "Jupiter is the largest planet."
+</div>
+
+<h4 class="subtopic">Implicit Memory Types</h4>
+
+<div class="card compare">
+  <span class="card-label">⚖ Implicit Memory Subtypes</span>
+  <table>
+    <tr><th>Type</th><th>Definition</th><th>Example</th></tr>
+    <tr><td><strong>Procedural memory</strong></td><td>How to perform motor or cognitive skills; hard to verbalize; rarely lost even after long delays</td><td>Riding a bike, playing piano, typing</td></tr>
+    <tr><td><strong>Priming</strong></td><td>More efficient information processing after previous exposure, WITHOUT consciously recalling that prior exposure</td><td>Responding faster to "nurse" after seeing "doctor"</td></tr>
+    <tr><td><strong>Statistical learning</strong></td><td>Encoding statistical regularities and stable patterns in the environment, used to predict the world</td><td>Segmenting speech into words based on transitional probabilities</td></tr>
+  </table>
+</div>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Contextual Cueing (Chun & Jiang, 1998)</span>
+  <p><strong>Task:</strong> Visual search for a target "T" among "L" distractors. Some displays were repeatedly shown (same spatial arrangement), others always new.</p>
+  <p><strong>Result:</strong> Search became faster over time for repeated displays — but participants were unaware they had seen those displays before.</p>
+  <p><strong>Conclusion:</strong> Priming — implicit learning of the spatial arrangement guides attention without conscious memory of past exposures. This is a contextual cueing effect.</p>
+</div>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Statistical Learning (Saffran et al., 1996)</span>
+  <p><strong>Task:</strong> 6–8 month old infants heard a 2-minute stream of an artificial language (3-syllable "words" like "pabiku," "golatu," "daropi") repeated in random order — no pauses, no other cues.</p>
+  <p><strong>Test:</strong> Infants heard either a real word (daropi) or a "part-word" (syllables spanning two words: "kupabi").</p>
+  <p><strong>Result:</strong> Infants listened longer to part-words (novelty preference) — showing they had learned the statistical regularities (transitional probabilities) of the artificial language.</p>
+  <p><strong>Implication:</strong> Statistical learning is powerful and operates from infancy; relevant to speech segmentation and language acquisition.</p>
+</div>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Graf et al. (1984) — Implicit vs. Explicit Amnesia</span>
+  <p><strong>Participants:</strong> Control vs. amnesic patients. Studied word list.</p>
+  <p><strong>Conditions:</strong></p>
+  <ul>
+    <li><strong>Free recall:</strong> Recall the words from the list → Amnesics performed WORSE</li>
+    <li><strong>Cued recall:</strong> "Complete the word using a word from the list: Ch____" → Amnesics WORSE</li>
+    <li><strong>Word stem completion (implicit):</strong> "Complete the word with the first thing that comes to mind: Ch____" → Amnesics performed like CONTROLS</li>
+  </ul>
+  <p><strong>Conclusion:</strong> Amnesics have impaired EXPLICIT memory but relatively preserved IMPLICIT memory. They show priming effects (implicit) without consciously remembering the word (explicit).</p>
+</div>
+
+<h3 class="topic">Autobiographical Memory</h3>
+
+<div class="definition">
+  <strong>Autobiographical memory:</strong> Memory for specific experiences from one's own life — includes both episodic components (specific events) and semantic components (general knowledge from life). Often multisensory (visual, olfactory, emotional).
+</div>
+
+<p><strong>Three components of autobiographical memory:</strong></p>
+<ul>
+  <li><strong>Sensory component:</strong> Visual memories are especially important — damage to visual cortex severely impacts autobiographical memory more than damage to other sensory areas</li>
+  <li><strong>Semantic component:</strong> Loss of semantic memory (facts) is strongly correlated with impaired autobiographical memory — you need semantic knowledge to narrate/reconstruct memories</li>
+  <li><strong>Emotional component:</strong> We attend to and retrieve emotional events more. Positive memories contain more sensory detail than negative ones (fading affect bias = positive memories are more resistant to forgetting)</li>
+</ul>
+
+<h4 class="subtopic">Flashbulb Memory (Talarico & Rubin, 2013; Rimmele et al., 2011)</h4>
+
+<div class="definition">
+  <strong>Flashbulb memory:</strong> A vivid, detailed memory of a shocking/emotionally charged event AND the context in which you learned about it (where you were, what you were doing). Examples: 9/11, death of a loved one.
+</div>
+
+<p><strong>Key finding:</strong> We are MORE CONFIDENT in flashbulb memories than ordinary memories, but they are NOT more accurate. Emotional intensity enhances confidence more than accuracy.</p>
+
+<h4 class="subtopic">Reminiscence Bump</h4>
+
+<div class="definition">
+  <strong>Reminiscence bump:</strong> Adults tend to have better memory for events that occurred between ages 10–30 (especially adolescence and early adulthood) — a bump in the middle of the lifespan memory curve, alongside better memory for recent events.
+</div>
+
+<p><strong>Three hypotheses for why:</strong></p>
+
+<div class="card compare">
+  <span class="card-label">⚖ Compare: Three Reminiscence Bump Hypotheses</span>
+  <table>
+    <tr><th>Hypothesis</th><th>Explanation</th></tr>
+    <tr><td><strong>Self-image hypothesis</strong></td><td>Memory is enhanced for events occurring as identity/self-image is being formed — this happens in adolescence and early adulthood</td></tr>
+    <tr><td><strong>Cognitive hypothesis</strong></td><td>Encoding is better during periods of rapid change followed by stability — adolescence/early adulthood = rapid change; the bump shifts for immigrants who experienced major life change later</td></tr>
+    <tr><td><strong>Cultural life-script hypothesis</strong></td><td>Cultures have shared expectations about life milestones (graduation, marriage, first job) — events matching these scripts are talked about frequently and thus better encoded/retrieved</td></tr>
+  </table>
+</div>
+
+<h3 class="topic">Memory as a Construct</h3>
+
+<h4 class="subtopic">Memory Is Not a Perfect Recording</h4>
+
+<div class="definition">
+  <strong>Non-veridicality:</strong> Memories are not fixed or perfect — they are reconstructed each time they are recalled, influenced by knowledge, expectations, and intervening events.
+</div>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Bartlett's "War of the Ghosts" (1932)</span>
+  <p><strong>Method:</strong> English participants read a piece of First Nations folklore ("The War of the Ghosts") and recalled it at various delays.</p>
+  <p><strong>Result:</strong> With short delays — relatively accurate. With longer delays — culturally unfamiliar details were omitted or changed to fit the participants' own schemas (e.g., "canoes" became "boats").</p>
+  <p><strong>Conclusion:</strong> Memory reconstruction is influenced by schemas — what we expect to be true or what makes sense in our cultural context fills in gaps or replaces unfamiliar details.</p>
+</div>
+
+<h4 class="subtopic">Source Monitoring</h4>
+
+<table>
+  <tr><th>Concept</th><th>Definition</th><th>Example</th></tr>
+  <tr><td><strong>Source monitoring</strong></td><td>The cognitive process of tracking WHERE information came from</td><td>Did I read that or did someone tell me?</td></tr>
+  <tr><td><strong>Source memory</strong></td><td>What you actually know about when/where/how you acquired information — the "metadata"</td><td>Remembering you read an article in The New York Times last Tuesday</td></tr>
+  <tr><td><strong>Source loss</strong></td><td>No longer knowing where information came from</td><td>"Where did I put my phone?" — you can't remember putting it anywhere</td></tr>
+  <tr><td><strong>Source misattribution</strong></td><td>Incorrect attribution of the source of a memory</td><td>Thinking you read something when you actually dreamed it</td></tr>
+</table>
+
+<h4 class="subtopic">Schemas and Scripts</h4>
+
+<div class="card compare">
+  <span class="card-label">⚖ Schema vs. Script</span>
+  <ul>
+    <li><strong>Schema:</strong> What you know about the environment from life experience (e.g., your schema for "kitchen" — what's typically there)</li>
+    <li><strong>Script:</strong> What typically HAPPENS in a given environment — a sequence of expected events (e.g., the script for "restaurant" — being seated, ordering, eating, paying)</li>
+  </ul>
+  <p>Schemas and scripts guide reconstruction of memory — we remember schema-consistent items better and sometimes falsely recall schema-consistent items that weren't present (Brewer & Treyens, 1981 office study).</p>
+</div>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Brewer & Treyens (1981) — Office Schema</span>
+  <p><strong>Method:</strong> Participants waited in an "office" for 35 seconds, then were asked to recall what they saw.</p>
+  <p><strong>Results:</strong></p>
+  <ul>
+    <li>Almost all remembered the desk and chair (schema-consistent, expected)</li>
+    <li>Only 8/30 remembered the skull (strongly schema-violating, unusual — memorable because it violated expectations)</li>
+    <li>9 participants remembered "books" — which were NOT present (false memory for schema-consistent items)</li>
+  </ul>
+  <p><strong>Conclusion:</strong> We both forget schema-violating items AND falsely recall schema-consistent items that weren't there. Memory is shaped by expectations.</p>
+</div>
+
+<h4 class="subtopic">Misinformation Effect (Loftus & Palmer, 1974)</h4>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Loftus & Palmer (1974) — Leading Questions</span>
+  <p><strong>Method:</strong> Participants watched films of minor car accidents. Then asked: "How fast were the cars going when they _______ each other?" The verb was varied: smashed / collided / bumped / hit / contacted.</p>
+  <p><strong>Result:</strong> Estimated speed increased with verb severity: smashed (~41 mph) &gt; collided (~39) &gt; bumped (~38) &gt; hit (~34) &gt; contacted (~32). A week later, those who heard "smashed" were more likely to falsely report seeing broken glass (not in the original film).</p>
+  <p><strong>Conclusion:</strong> Post-event misinformation can alter memory — the verb used in a question influenced what participants "remembered" seeing. Leading questions are dangerous in eyewitness testimony.</p>
+</div>
+
+<div class="definition">
+  <strong>Gaslighting:</strong> A form of abuse based on misinformation — systematically manipulating someone's perception of reality to make them question their own memories and sanity. Exploits the same mechanisms as the misinformation effect.
+</div>
+
+<div class="mcq-section">
+  <h3>🎯 Week 6 Practice MCQs</h3>
+
+  <div class="mcq-q">
+    <p>1. "The janitor changing the trash during class a few weeks ago" is an example of what type of long-term memory?</p>
+    <ul class="mcq-options">
+      <li>a) Autobiographical</li>
+      <li class="correct">b) Episodic ✓</li>
+      <li>c) Statistical learning</li>
+      <li>d) Semantic</li>
+      <li>e) Procedural</li>
+    </ul>
+    <div class="answer">Episodic = specific event tied to a time/place, not personally significant enough to be autobiographical. Autobiographical memory is for personally significant life experiences.</div>
+  </div>
+
+  <div class="mcq-q">
+    <p>2. How do you segment "mondayistoday" into real words? This best illustrates:</p>
+    <ul class="mcq-options">
+      <li>a) Episodic memory for language</li>
+      <li>b) Semantic priming</li>
+      <li class="correct">c) Statistical learning — you learned the probabilistic patterns between syllables in your language ✓</li>
+      <li>d) Procedural memory for reading</li>
+      <li>e) Contextual cueing</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>3. After class, you and a classmate witness a duck waddling onto the bus. Next week you are both separately asked about it. What do you expect?</p>
+    <ul class="mcq-options">
+      <li>a) Both give identical answers to the same questions</li>
+      <li>b) Both give identical answers to different questions</li>
+      <li class="correct">c) If asked the same questions in separate sessions, you'll give different answers (memory is reconstructive and inconsistent) ✓</li>
+      <li>d) Neither will remember because it was unexpected (inattentional blindness)</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>4. Which of the following is the most likely to violate a schema of the environment?</p>
+    <ul class="mcq-options">
+      <li class="correct">a) Flat-screen TV in a backyard ✓</li>
+      <li>b) Books in a kitchen</li>
+      <li>c) Desk in an office</li>
+      <li>d) Dishes in a sink</li>
+      <li>e) Towels in a bathroom</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>5. Opening an app on your phone is an example of:</p>
+    <ul class="mcq-options">
+      <li>a) Episodic memory</li>
+      <li class="correct">b) Procedural memory ✓</li>
+      <li>c) Statistical learning</li>
+      <li>d) Semantic memory</li>
+      <li>e) Priming</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>6. In Graf et al.'s (1984) word stem completion task, amnesic patients performed similarly to controls. This demonstrates:</p>
+    <ul class="mcq-options">
+      <li>a) LTM is not affected by hippocampal damage</li>
+      <li class="correct">b) Implicit memory (priming) is relatively preserved in anterograde amnesia, dissociated from explicit memory ✓</li>
+      <li>c) Word stem completion is a form of episodic recall</li>
+      <li>d) Cued recall tests implicit memory better than word stems</li>
+      <li>e) Amnesics' working memory is sufficient for the task</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>7. Which explains consolidation at the synaptic level?</p>
+    <ul class="mcq-options">
+      <li>a) Strengthening and enlarging the hippocampus</li>
+      <li class="correct">b) Long-term potentiation — increased synaptic strength following repeated co-activation of pre- and post-synaptic neurons, afforded by structural changes ✓</li>
+      <li>c) Increased blood flow to the hippocampus during sleep</li>
+      <li>d) Expansion of neocortical neurons in memory-relevant areas</li>
+      <li>e) Distribution of memories from the hippocampus to the neocortex</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════ -->
+<h2 class="week-header" id="w7">WEEK 7 (Lecture 7) — Language, Part I</h2>
+
+<h3 class="topic">What is Language?</h3>
+
+<p>Language has 6 defining properties:</p>
+
+<table>
+  <tr><th>Property</th><th>Definition</th><th>Example/Detail</th></tr>
+  <tr><td><strong>Communicative</strong></td><td>Transmits information between 2+ communicators; can use any sensory channel; verbal and/or non-verbal</td><td>Co-speech gestures accompany language</td></tr>
+  <tr><td><strong>Referential</strong></td><td>Refers to people, things, actions, ideas. Pointing gestures are often used referentially.</td><td>"I'll take that one" + pointing gesture</td></tr>
+  <tr><td><strong>Meaningful</strong></td><td>We have a mental lexicon linking words to representations. Words can be accessed phonologically (by sound) or orthographically (by written form).</td><td>Mental lexicon organized like a semantic web</td></tr>
+  <tr><td><strong>Structured</strong></td><td>Governed by syntax (rules about word combinations, e.g., Subject-Verb-Object in English)</td><td>"Colorless green ideas sleep furiously" — syntactically correct but semantically nonsensical → syntax and semantics are separate</td></tr>
+  <tr><td><strong>Creative</strong></td><td><em>Productivity</em> = limitless ability to produce new sentences. <em>Recursion</em> = embedding clauses within clauses infinitely.</td><td>"Janet thinks that Anna knows that Mark is smart…"</td></tr>
+  <tr><td><strong>Uniquely human</strong></td><td>Only humans exhibit all these properties. Animal communication doesn't have generative grammar, recursion, etc.</td><td>Koko understood ~2000 words; Kanzi comparable to 2-yr-old — but these may be chains of conditioned responses</td></tr>
+</table>
+
+<h3 class="topic">Psycholinguistics: Three Core Areas</h3>
+
+<table>
+  <tr><th>Area</th><th>Question</th></tr>
+  <tr><td><strong>Production</strong></td><td>How do we produce language?</td></tr>
+  <tr><td><strong>Processing</strong></td><td>How do we comprehend and understand language?</td></tr>
+  <tr><td><strong>Acquisition</strong></td><td>How do we acquire and learn language?</td></tr>
+</table>
+
+<h4 class="subtopic">Language Production: Three Stages</h4>
+
+<ol>
+  <li><strong>Conceptualization</strong> — organize what you intend to communicate; consider social context, audience, goals. (E.g., when your vegetarian friend asks for a restaurant recommendation, you take her dietary preferences into account here.)</li>
+  <li><strong>Planning & Formulation</strong> — choose words, plan their sounds (phonological), organize into syntactic structure. (E.g., string together the sounds for your food recommendation here.)</li>
+  <li><strong>Articulation</strong> — execute the physical signal via vocal tract (speaking) or hands (writing).</li>
+</ol>
+
+<h4 class="subtopic">Speech Errors</h4>
+
+<ul>
+  <li><strong>Exchange errors at word level:</strong> "The tree fell from the apple" (apple from the tree). Shows words are planned in advance before speaking.</li>
+  <li><strong>Exchange errors at phoneme level:</strong> "A half-warmed fish" (a half-formed wish). Shows words are assembled from parts, not retrieved as whole units.</li>
+  <li><strong>Filler words</strong> (um, uh) — NOT errors; signal upcoming important information.</li>
+</ul>
+
+<h4 class="subtopic">Language Processing: Parsing</h4>
+
+<div class="definition">
+  <strong>Parsing:</strong> The process of analyzing incoming language to determine word and sentence structure. In speech, listeners hear ~150 words/minute with no clear boundaries.
+</div>
+
+<p><strong>Garden path sentences</strong> — temporarily lead the reader toward one interpretation before the end forces reinterpretation:</p>
+<ul>
+  <li>"The horse raced past the barn fell." (first parsed as "the horse raced past the barn" — but the verb is "fell")</li>
+  <li>"The florist sent the flowers was pleased."</li>
+</ul>
+
+<p><strong>Processing penalties</strong> — slower reading/comprehension at points of structural ambiguity or misanalysis.</p>
+
+<p><strong>Incremental processing</strong> — language is processed word-by-word, immediately, as each word arrives.</p>
+
+<p><strong>Prosody</strong> — intonation and rhythm help resolve ambiguities in speech (e.g., sarcastic vs. genuine "I love your shoes").</p>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Tanenhaus et al. (1995) — Spoken Ambiguity Resolution</span>
+  <p><strong>Method:</strong> Participants wore eye trackers while hearing: "Put the apple on the towel in the box" while viewing either a one-referent (one apple, a towel) or two-referent (two apples, one on a towel) scene.</p>
+  <p><strong>Key ambiguity:</strong> "On the towel" is temporarily ambiguous — is it the destination (put the apple ONTO the towel) or a modifier (the apple THAT IS ON the towel)?</p>
+  <p><strong>Results:</strong></p>
+  <ul>
+    <li>One-referent: participants initially look at the wrong location (interpreting "on the towel" as destination)</li>
+    <li>Two-referent: participants quickly look at the apple on the towel (using visual scene to disambiguate "on the towel" as a modifier)</li>
+  </ul>
+  <p><strong>Conclusion:</strong> Visual and linguistic information are integrated immediately. We interpret language word-by-word and use available visual context to resolve ambiguity in real time.</p>
+</div>
+
+<h4 class="subtopic">Language Acquisition: Innate vs. Learned</h4>
+
+<div class="card compare">
+  <span class="card-label">⚖ Compare: Behaviourist vs. Cognitive View of Language Acquisition</span>
+  <table>
+    <tr><th></th><th>Behaviourist View (Skinner)</th><th>Cognitive/Nativist View (Chomsky)</th></tr>
+    <tr><td><strong>Claim</strong></td><td>Language is learned like any other skill — via operant conditioning, imitation, reinforcement</td><td>We are born with a language acquisition device (LAD) and universal grammar — an innate system of rules shared by all languages</td></tr>
+    <tr><td><strong>Problem</strong></td><td>Cannot explain: productivity (producing new sentences), poverty of the stimulus, overgeneralization</td><td>Supported by: critical period, overgeneralization, poverty of stimulus</td></tr>
+    <tr><td><strong>Evidence</strong></td><td>—</td><td>Children say "I runned home" — applying the wrong but systematic rule (not imitating)</td></tr>
+  </table>
+</div>
+
+<p><strong>Poverty of the stimulus:</strong> Children are not exposed to nearly enough information to deduce the rules of language through conditioning/imitation alone — yet they acquire them rapidly. This supports an innate capacity.</p>
+
+<p><strong>Overgeneralization:</strong> Children apply rules in "incorrect" ways (e.g., "runned," "goed") — showing they learn RULES, not just specific word forms. They couldn't imitate this; they must be extracting abstract rules.</p>
+
+<p><strong>Critical period:</strong> A developmental window (~birth to ~17 years) during which language acquisition is fastest and easiest. Evidence: Genie, deprived of language until age 13, acquired vocabulary but impaired grammar — aligns with the critical period hypothesis.</p>
+
+<h3 class="topic">Building Blocks of Language</h3>
+
+<h4 class="subtopic">Phonemes</h4>
+
+<div class="definition">
+  <strong>Phoneme:</strong> The basic unit of sound in language — the smallest unit that can change meaning (e.g., /p/ vs. /b/ in "pat" vs. "bat"). English has 44 phonemes.
+</div>
+
+<p><strong>Three dimensions of phonemes:</strong></p>
+<ol>
+  <li><strong>Voicing</strong> — whether vocal cords vibrate (voiced /b/ vs. voiceless /p/)</li>
+  <li><strong>Place of articulation</strong> — where airflow is altered (bilabial = both lips; dental = teeth; etc.)</li>
+  <li><strong>Manner of articulation</strong> — how airflow is altered (stop, fricative, nasal, etc.)</li>
+</ol>
+
+<p><strong>Minimal pairs:</strong> Word pairs differing by only one phoneme (bat/cat, bin/pin) — used to demonstrate distinct phonemes.</p>
+
+<p><strong>Problems with phoneme perception:</strong></p>
+<ul>
+  <li><strong>Lack of invariance problem:</strong> The acoustic signal for a phoneme varies across speakers, contexts, speeds — there's no single invariant acoustic pattern per phoneme</li>
+  <li><strong>Segmentation problem:</strong> Natural speech has no clear boundaries between words — it flows continuously</li>
+</ul>
+
+<p><strong>Voice Onset Time (VOT) & Categorical Perception:</strong> The time between releasing a plosive consonant and the onset of voicing. VOT distinguishes /ba/ (short VOT) from /pa/ (longer VOT). Despite the gradual continuum of VOTs, perception is CATEGORICAL — a sharp boundary between "ba" and "pa." This is categorical perception.</p>
+
+<p><strong>The McGurk Effect:</strong> When the lip movements for "ga" are dubbed onto the audio of "ba," people hear "da." Demonstrates that speech perception is multimodal — visual and auditory information are integrated.</p>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Trehub's Perceptual Narrowing (Native Language Tuning)</span>
+  <p><strong>Who:</strong> Sandra Trehub (1938–2023, spent career at UTM)</p>
+  <p><strong>Finding:</strong> Infants can discriminate ALL phonemes from all languages at birth, but by ~12 months of age, perceptual narrowing occurs — sensitivity narrows to phonemes in their native language. Non-native phoneme distinctions become harder to make.</p>
+  <p><strong>Example:</strong> Japanese infants initially distinguish /r/ and /l/ (not distinct phonemes in Japanese), but lose this ability by ~12 months. English infants retain it.</p>
+</div>
+
+<p><strong>Phonemic restoration effect:</strong> If a phoneme is replaced with noise, listeners fill in the missing phoneme with what is contextually expected — they don't notice the deletion. Shows that language perception is not just bottom-up; it's predictive and reconstructive.</p>
+
+<h4 class="subtopic">Morphemes</h4>
+
+<div class="definition">
+  <strong>Morpheme:</strong> The smallest unit of language with meaning or grammatical function.
+</div>
+
+<div class="card compare">
+  <span class="card-label">⚖ Types of Morphemes</span>
+  <table>
+    <tr><th>Type</th><th>Definition</th><th>Example</th></tr>
+    <tr><td><strong>Free morpheme</strong></td><td>Can appear on its own as a word</td><td>"cat," "dog," "shoe"</td></tr>
+    <tr><td><strong>Bound morpheme</strong></td><td>Must appear attached to a root</td><td>"-ed," "-er," "un-"</td></tr>
+    <tr><td><strong>Inflectional morpheme (bound)</strong></td><td>Signals grammatical information WITHOUT changing the core meaning or word class</td><td>"friends" (plural -s), "cooked" (past tense -ed)</td></tr>
+    <tr><td><strong>Derivational morpheme (bound)</strong></td><td>CHANGES the meaning or part of speech of the root</td><td>"teach" → "teacher" (-er), "friend" → "friendly" (-ly)</td></tr>
+  </table>
+</div>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Berko's Wug Test (1958)</span>
+  <p><strong>Who:</strong> Jean Berko-Gleason</p>
+  <p><strong>Method:</strong> Showed children a picture of a made-up creature ("This is a wug"). Then showed two of them: "Now there are two of them. There are two ___?" Children who know the morphological rule should say "wugs."</p>
+  <p><strong>Result:</strong> Children (even preschoolers) correctly applied plural rules to novel words — they didn't memorize the plural; they extracted the RULE.</p>
+  <p><strong>Implication:</strong> Children learn morphological rules productively — they can apply them to words they've never heard before.</p>
+</div>
+
+<h4 class="subtopic">The Lexicon</h4>
+
+<div class="definition">
+  <strong>Mental lexicon:</strong> All the words someone understands (regardless of modality — speech or reading). Words are organized as a semantic network where similar/related words are connected.
+</div>
+
+<div class="definition">
+  <strong>Collins & Loftus Spreading Activation Model:</strong> Words (nodes) in the mental lexicon are linked by semantic relatedness. Activating one word spreads activation along connected links, temporarily lowering the threshold for activating related words. More related = stronger connection = faster activation.
+</div>
+
+<p><strong>Testing the mental lexicon — Lexical Decision Tasks:</strong> Participants judge whether a letter string is a word or non-word, as quickly as possible.</p>
+
+<p><strong>Semantic priming:</strong> Responding faster to "nurse" after seeing "doctor" than after seeing "butter" — because "doctor" pre-activates the "nurse" node through spreading activation.</p>
+
+<p><strong>Word frequency effect:</strong> Faster responses to high-frequency words (adult) than low-frequency words (adieu) — possibly because frequent words have higher resting activation or lower threshold for recognition.</p>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Marian & Spivey (2003) — The Bilingual Lexicon</span>
+  <p><strong>Participants:</strong> Russian-English bilinguals wearing an eye tracker</p>
+  <p><strong>Method:</strong> Object manipulation task. Heard "pick up the speaker" while viewing a table with objects: speaker, spichki (Russian for matches — phonologically similar to "speaker"), book, horse.</p>
+  <p><strong>Result:</strong> Bilinguals looked MORE at the between-language competitor (spichki) than unrelated distractors, even though the task was entirely in English.</p>
+  <p><strong>Conclusion:</strong> Both languages are co-activated simultaneously in bilingual speakers — L1 and L2 representations are activated in parallel when hearing a word in either language.</p>
+</div>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Bergelson & Swingley (2012) — When We Acquire Our Lexicon</span>
+  <p><strong>Participants:</strong> 6–9 month old infants (very young!)</p>
+  <p><strong>Method:</strong> Eye tracking "looking-while-listening" task. Mother says "Where is the milk?" while infant views images of milk and an unrelated item.</p>
+  <p><strong>Result:</strong> Infants at 6–9 months fixated more on the target (milk) — showing basic word comprehension and the beginning of meaning abstraction.</p>
+  <p><strong>Conclusion:</strong> Lexical acquisition begins very early — infants generalize word meanings from daily experience (abstraction) starting before 12 months.</p>
+</div>
+
+<div class="mcq-section">
+  <h3>🎯 Week 7 Practice MCQs</h3>
+
+  <div class="mcq-q">
+    <p>1. "She walked quickly" — the "-ed" in "walked" and the "-ly" in "quickly" are respectively:</p>
+    <ul class="mcq-options">
+      <li>a) Both derivational morphemes</li>
+      <li class="correct">b) An inflectional morpheme ("-ed" = grammatical past tense, no change in word class) and a derivational morpheme ("-ly" = changes adjective "quick" to adverb "quickly") ✓</li>
+      <li>c) Both inflectional morphemes</li>
+      <li>d) Free morphemes attached to bound morphemes</li>
+      <li>e) A derivational morpheme and a free morpheme</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>2. The McGurk effect demonstrates that:</p>
+    <ul class="mcq-options">
+      <li>a) Phoneme perception is entirely based on auditory input</li>
+      <li class="correct">b) Speech perception is multimodal — visual articulatory information is automatically integrated with auditory information ✓</li>
+      <li>c) Perceptual narrowing affects cross-modal phoneme perception</li>
+      <li>d) Categorical perception creates rigid phoneme boundaries</li>
+      <li>e) The segmentation problem is solved by visual cues</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>3. Trehub's perceptual narrowing finding (by ~12 months) is important because it shows:</p>
+    <ul class="mcq-options">
+      <li>a) Infants can only discriminate phonemes in their native language from birth</li>
+      <li class="correct">b) Infants initially discriminate all phoneme contrasts universally, but sensitivity narrows to native language phonemes as a function of language experience ✓</li>
+      <li>c) Multilingual infants fail to narrow their phoneme categories</li>
+      <li>d) Categorical perception develops by 12 months for all languages</li>
+      <li>e) VOT differences are not perceivable before 12 months</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>4. "Teacher" contains how many morphemes, and what are they?</p>
+    <ul class="mcq-options">
+      <li>a) 1 free morpheme</li>
+      <li class="correct">b) 2 morphemes: "teach" (free) + "-er" (derivational bound morpheme, changes verb to noun) ✓</li>
+      <li>c) 2 morphemes: "teach" (free) + "-er" (inflectional bound morpheme)</li>
+      <li>d) 3 phonemes forming one morpheme</li>
+      <li>e) 2 free morphemes</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>5. Which word would be most strongly linked to "cat" in the spreading activation model (Collins & Loftus)?</p>
+    <ul class="mcq-options">
+      <li>a) Chair</li>
+      <li>b) Box</li>
+      <li>c) Bowl</li>
+      <li>d) Tree</li>
+      <li class="correct">e) Dog — most semantically related as a fellow household pet ✓</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════ -->
+<h2 class="week-header" id="w8">WEEK 8 (Lecture 8) — Language, Part II: Reading, Sapir-Whorf, Levels of Processing</h2>
+
+<h3 class="topic">Eye Movements in Reading</h3>
+
+<p>Reading is not a smooth, continuous scan — skilled readers:</p>
+<ul>
+  <li>Make <strong>saccades</strong> (rapid jumps) between fixation points</li>
+  <li>Don't fixate every word — skip common/predictable words</li>
+  <li>Make <strong>regressions</strong> (leftward saccades) when comprehension fails</li>
+</ul>
+
+<div class="definition">
+  <strong>Visual span:</strong> The window of text around your fixation point that you can use for reading. Extends further in the direction you're reading. Looking at "of": letters in the immediate area are easily readable; slightly more in the rightward (reading) direction.
+</div>
+
+<h4 class="subtopic">Word Superiority Effect</h4>
+
+<div class="definition">
+  <strong>Word superiority effect:</strong> Letters are recognized more quickly and accurately when embedded in a word than when in a non-word. Shows that reading is not just letter-by-letter recognition — higher-level word knowledge feeds back to help letter recognition (top-down processing in reading).
+</div>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Rayner et al. (2006) — Letter Transpositions</span>
+  <p><strong>Method:</strong> Normal text vs. internal letter transpositions (slove) vs. ending transpositions (problme) vs. beginning transpositions (rpoblem).</p>
+  <p><strong>Result:</strong> Beginning transpositions produced the most fixations, slowest reading speed, and most regressions. Internal transpositions were easiest to read.</p>
+  <p><strong>Conclusion:</strong> The beginning and end of words are most important for reading. The letters in the middle can be scrambled with relatively little cost to reading speed (the famous "it deosn't mttaer" demonstration — but this only holds for internally transposed words).</p>
+</div>
+
+<h4 class="subtopic">EEG Measures of Language Processing: N400 and P600</h4>
+
+<div class="card compare">
+  <span class="card-label">⚖ Compare: N400 vs. P600</span>
+  <table>
+    <tr><th></th><th>N400</th><th>P600</th></tr>
+    <tr><td><strong>What it is</strong></td><td>A negative voltage deflection ~400 ms after a word is encountered</td><td>A positive voltage deflection ~600 ms after a word is encountered</td></tr>
+    <tr><td><strong>Triggered by</strong></td><td>Semantic anomalies — a word that doesn't make semantic sense in context ("I take my coffee with dog")</td><td>Syntactic anomalies — a grammatical violation ("The horse raced past the barn fell" → reanalysis required)</td></tr>
+    <tr><td><strong>What it measures</strong></td><td>Semantic integration difficulty</td><td>Syntactic reanalysis/repair</td></tr>
+    <tr><td><strong>Practice Q</strong></td><td>Use N400 for semantic violations</td><td>Use P600 for garden path sentences like "The horse raced past the barn fell" — requires syntactic reanalysis = P600</td></tr>
+  </table>
+</div>
+
+<h3 class="topic">Does Language Shape Thought? — Sapir-Whorf Hypothesis</h3>
+
+<div class="definition">
+  <strong>Sapir-Whorf Hypothesis (strong version):</strong> Language fundamentally determines and shapes thought — without the words for a concept, you cannot think it.
+</div>
+
+<div class="definition">
+  <strong>Weak version:</strong> Language does not fundamentally constrain thought, but having distinct linguistic labels for concepts makes it easier to think about, categorize, and process them.
+</div>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Winawer et al. (2007) — Colour and Language</span>
+  <p><strong>Background:</strong> English has one word for light and dark blue ("blue"). Russian has two: siniy (dark blue) and goluboy (light blue) — these are obligatory distinctions, not just options.</p>
+  <p><strong>Task:</strong> "Is the bottom left or right square the same as the top square?" for pairs within a category vs. across categories.</p>
+  <p><strong>Result:</strong> Russian speakers were FASTER when the colours crossed the Russian siniy/goluboy boundary (cross-category discrimination) compared to within-category. English speakers showed this boundary effect much less.</p>
+  <p><strong>Crucial detail:</strong> When Russian speakers had to simultaneously repeat a string of numbers (verbal interference), their advantage disappeared — showing the advantage is purely linguistic, not perceptual.</p>
+  <p><strong>Conclusion:</strong> Supports the WEAK Sapir-Whorf hypothesis — language affects higher cognitive processes like categorization, not basic perception.</p>
+</div>
+
+<h3 class="topic">Levels of Language Processing</h3>
+
+<div class="card compare">
+  <span class="card-label">⚖ Shallow → Deep Processing</span>
+  <table>
+    <tr><th>Level</th><th>Type</th><th>What's processed</th></tr>
+    <tr><td>Shallow</td><td><strong>Syntax-level</strong></td><td>Surface structure — grammatical roles, word order, morphological form</td></tr>
+    <tr><td>Intermediate</td><td><strong>Semantics</strong></td><td>Meaning — what words and sentences mean</td></tr>
+    <tr><td>Deep</td><td><strong>Pragmatics</strong></td><td>Reasoning about language in context — speaker intentions, perspective, common ground</td></tr>
+  </table>
+</div>
+
+<h4 class="subtopic">Shallow Processing: Pronoun Resolution & First-Mention Bias</h4>
+
+<div class="definition">
+  <strong>Pronoun resolution:</strong> The process of determining the referent of a pronoun (what/who "she," "it," "he" refers to).
+  <strong>Antecedent:</strong> Any possible referent for a pronoun in the sentence context.
+</div>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Arnold et al. (2000) — First-Mention Bias</span>
+  <p><strong>Method:</strong> Adult participants heard sentences about characters while their eye movements were tracked. "Mr. Biggs is bringing some mail to Maria, while a violent storm is beginning. She's carrying an umbrella..."</p>
+  <p><strong>Conditions:</strong> Same-gender (ambiguous pronoun) vs. different-gender (unambiguous pronoun) characters.</p>
+  <p><strong>Result:</strong> With ambiguous same-gender pronouns, participants showed a <strong>first-mention bias</strong> — they tended to interpret the pronoun as referring to the subject-position (first-mentioned) character.</p>
+  <p><strong>Conclusion:</strong> In the face of ambiguity, we rely on shallow heuristics (first-mentioned = subject) rather than deep reasoning about who is more likely to be doing what. This is a syntactic, surface-level cue.</p>
+</div>
+
+<h4 class="subtopic">Semantic Processing: Frazier & Rayner (1990)</h4>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Frazier & Rayner (1990) — Sense vs. Meaning Ambiguity</span>
+  <p><strong>Key distinction:</strong></p>
+  <ul>
+    <li><strong>Meaning ambiguity (homonyms):</strong> Same word, completely different meanings ("pupil" = part of eye vs. student)</li>
+    <li><strong>Sense ambiguity:</strong> Same word, related but different meanings ("newspaper" = physical object vs. organization)</li>
+  </ul>
+  <p><strong>Method:</strong> Eye-tracking in reading. Sentences were disambiguated at the end.</p>
+  <p><strong>Results:</strong></p>
+  <ul>
+    <li><strong>Meaning ambiguity conditions:</strong> Larger processing penalties — readers immediately commit to one meaning (pupil = eye), so the other meaning (student) comes as a surprise</li>
+    <li><strong>Sense ambiguity conditions:</strong> Smaller penalties — readers can delay commitment because the meanings overlap; shared features allow simultaneous activation</li>
+  </ul>
+  <p><strong>Conclusion:</strong> Semantic processing happens on top of syntactic processing (deeper level). When meanings are unrelated, we garden-path ourselves; when related, we stay more open.</p>
+</div>
+
+<h4 class="subtopic">Pragmatics: Deep Processing</h4>
+
+<div class="definition">
+  <strong>Pragmatics:</strong> How the communicative function of language depends on context, speaker knowledge, listener knowledge, and recursive reasoning about what each party knows. The study of language in use, beyond literal meaning.
+</div>
+
+<h4 class="subtopic">Rational Speech Act (RSA) Framework</h4>
+
+<div class="definition">
+  <strong>RSA Framework (Goodman & Frank, 2016):</strong> A model of pragmatic communication where a rational listener reasons about what a speaker would have said if they meant something else. This requires recursive reasoning — "If she had meant X, she would have said Y instead of Z, so she must mean Z."
+</div>
+
+<p><strong>Pragmatic listener</strong> vs. <strong>literal listener:</strong></p>
+<ul>
+  <li>A literal listener takes language at face value — "my friend with glasses" could be either person with glasses</li>
+  <li>A pragmatic listener reasons: "If the speaker had meant the person with the hat, they would have said 'with the hat' — so they must mean the person with glasses but no hat"</li>
+</ul>
+
+<h4 class="subtopic">Grice's Maxims of Cooperative Conversation (1975)</h4>
+
+<table>
+  <tr><th>Maxim</th><th>Principle</th><th>Violation Example</th></tr>
+  <tr><td><strong>Quality</strong></td><td>Say only what you believe to be true</td><td>"The capital of Germany is Amsterdam" — violates quality (wrong)</td></tr>
+  <tr><td><strong>Relation</strong></td><td>Be relevant to the communicative goal</td><td>Speaker A asks "When is the wedding?" — Speaker B answers about potatoes → violates relation</td></tr>
+  <tr><td><strong>Quantity</strong></td><td>Say enough but not too much; be as informative as needed</td><td>5-minute story to answer "how many languages do you speak?" → violates quantity (too much) OR spelling out "M-C-D-O-N-A-L-D-S" → violates manner (not quantity)</td></tr>
+  <tr><td><strong>Manner</strong></td><td>Be clear, orderly, unambiguous</td><td>Using unnecessarily complex language; spelling out MCDONALD'S instead of saying it → violates manner</td></tr>
+</table>
+
+<div class="card exam-tip">
+  <span class="card-label">🎯 Exam Trap: Grice's Maxims</span>
+  <strong>Spelling out "M-C-D-O-N-A-L-D-S"</strong> = violates <strong>Manner</strong> (not clear/orderly; unnecessarily complex). Students often say Quantity, but it's Manner because the information is there — just delivered in an unclear, circuitous way.<br>
+  <strong>5-minute story to answer a yes/no question</strong> = violates <strong>Quantity</strong> (too much information).<br>
+  <strong>"When is the wedding?" → "What kind of potatoes are these?"</strong> = violates <strong>Relation</strong> (irrelevant).<br>
+  <strong>"The capital of Germany is Amsterdam"</strong> = violates <strong>Quality</strong> (false).
+</div>
+
+<h4 class="subtopic">Perspective Taking and Pronoun Resolution</h4>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Simovic & Chambers (2023) — Antecedent Judgement Task</span>
+  <p><strong>Sentences:</strong></p>
+  <ul>
+    <li>"Madeline TOLD Anna that SHE remembers when the lecture starts." → she = Madeline (Madeline is telling Anna; Madeline is asserting SHE knows)</li>
+    <li>"Madeline ASKED Anna if SHE remembers when the lecture starts." → she = Anna (Madeline is asking Anna; the question is directed AT Anna)</li>
+  </ul>
+  <p><strong>Method:</strong> Participants made antecedent judgements (who does "she" refer to?) for many such sentences.</p>
+  <p><strong>Result:</strong> ~100% of participants selected Madeline (subject) for "told" and ~100% selected Anna (object) for "asked" — aligned with intuition, not just first-mention bias.</p>
+  <p><strong>Conclusion:</strong> Readers engage in deep pragmatic perspective-taking for pronoun resolution — even going against shallow first-mention bias. Also highlights that Large Language Models (LLMs) struggle with this level of world-knowledge-based reasoning.</p>
+</div>
+
+<div class="mcq-section">
+  <h3>🎯 Week 8 Practice MCQs</h3>
+
+  <div class="mcq-q">
+    <p>1. "The horse raced past the barn fell" is a garden path sentence. What ERP component would you expect when a reader reaches "fell"?</p>
+    <ul class="mcq-options">
+      <li>a) N400 — because "fell" is semantically unexpected</li>
+      <li class="correct">b) P600 — because the reader must perform syntactic reanalysis (re-parsing "raced" as a relative clause verb) ✓</li>
+      <li>c) N400 — because lexical access is disrupted</li>
+      <li>d) P600 — because "fell" violates semantic selectional restrictions</li>
+      <li>e) Neither — garden path sentences don't produce ERP effects</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>2. In Winawer et al.'s (2007) colour study, when Russian speakers were given a simultaneous verbal interference task, their advantage in discriminating siniy/goluboy colours disappeared. This supports:</p>
+    <ul class="mcq-options">
+      <li>a) The strong Sapir-Whorf hypothesis — language directly shapes basic perception</li>
+      <li class="correct">b) The weak Sapir-Whorf hypothesis — the Russian advantage is purely linguistic, not a difference in basic colour perception ✓</li>
+      <li>c) That colour perception in humans is language-independent</li>
+      <li>d) That Russian and English speakers have identical colour perception</li>
+      <li>e) That verbal interference affects only semantic memory, not perception</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>3. In Frazier & Rayner (1990), readers showed SMALLER processing penalties for sense ambiguities compared to meaning ambiguities. Why?</p>
+    <ul class="mcq-options">
+      <li a>a) Sense ambiguities are more frequent and thus better practiced</li>
+      <li class="correct">b) In sense ambiguity, the two meanings share overlapping features, so readers can delay commitment rather than garden-pathing into one meaning ✓</li>
+      <li>c) Meaning ambiguity occurs at the phonological level, causing more delay</li>
+      <li>d) Sense ambiguities are processed at the pragmatic level, which is faster</li>
+      <li>e) Readers skip sense-ambiguous words entirely</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>4. "Madeline asked Anna if she remembers when the lecture starts." Most participants chose Anna as the antecedent because:</p>
+    <ul class="mcq-options">
+      <li>a) "Anna" comes after "Madeline" (recency effect)</li>
+      <li>b) First-mention bias predicts selecting Madeline, but this is an exception</li>
+      <li class="correct">c) Deep pragmatic reasoning: "asked" implies Madeline is requesting information from Anna — so "she remembers" must refer to Anna ✓</li>
+      <li>d) Statistical learning of typical asking scenarios predicts Anna</li>
+      <li>e) The passive voice places Anna in subject position</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>5. Which Grice maxim is violated by the statement: "I am going to get something at M-C-D-O-N-A-L-D-S" (spelling it out)?</p>
+    <ul class="mcq-options">
+      <li>a) Quality</li>
+      <li>b) Relation</li>
+      <li>c) Quantity</li>
+      <li class="correct">d) Manner — it violates clarity and straightforwardness ✓</li>
+      <li>e) None of the above</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════ -->
+<h2 class="week-header" id="w9">WEEK 9 (Lecture 9) — Decision Making</h2>
+
+<h3 class="topic">Rational vs. Irrational Decision Making</h3>
+
+<div class="definition">
+  <strong>Predictable irrationality:</strong> Our decision-making errors are systematic and reliable — biased in consistent, predictable directions. Tversky & Kahneman (1974) established this, earning Kahneman the Nobel Prize in Economics (2002).
+</div>
+
+<h4 class="subtopic">Thinking Fast and Slow — System 1 vs. System 2</h4>
+
+<div class="card compare">
+  <span class="card-label">⚖ Compare: System 1 vs. System 2</span>
+  <table>
+    <tr><th></th><th>System 1</th><th>System 2</th></tr>
+    <tr><td><strong>Speed</strong></td><td>Fast, automatic, effortless</td><td>Slow, deliberate, effortful</td></tr>
+    <tr><td><strong>Mechanism</strong></td><td>Heuristics, intuitions</td><td>Conscious reasoning, logic</td></tr>
+    <tr><td><strong>Examples from this course</strong></td><td>Parallel visual search; shallow pronoun processing; reaching for a familiar protein bar</td><td>Serial search; pragmatic reasoning; evaluating a health insurance policy</td></tr>
+    <tr><td><strong>Errors</strong></td><td>Biased, but fast and often good enough</td><td>Slower, but more accurate when fully engaged</td></tr>
+    <tr><td><strong>Key point</strong></td><td>System 1 isn't just "bad" — it's efficient and often correct. Don't equate System 1 with always wrong.</td><td>System 2 is the override mechanism</td></tr>
+  </table>
+</div>
+
+<div class="card exam-tip">
+  <span class="card-label">🎯 Critical Exam Note</span>
+  <strong>System 1 is FAST; System 2 is SLOW.</strong> The exam will NOT clarify this. Know it cold.
+</div>
+
+<h3 class="topic">Heuristics</h3>
+
+<h4 class="subtopic">Base Rate Fallacy & Representativeness Heuristic</h4>
+
+<div class="definition">
+  <strong>Base rate fallacy:</strong> Ignoring base rate (prior probability) information when making judgements — focusing instead on how representative something seems.
+</div>
+
+<div class="definition">
+  <strong>Representativeness heuristic:</strong> Estimating the likelihood of something based on how well it matches a prototype or stereotype. (e.g., judging "Steve" as a librarian because he matches the librarian stereotype, ignoring that there are vastly more salespeople than librarians.)
+</div>
+
+<h4 class="subtopic">Conjunction Fallacy</h4>
+
+<div class="definition">
+  <strong>Conjunction fallacy:</strong> Incorrectly judging that the joint probability of two events (A AND B) is higher than either event alone. The "Linda problem" — most people say "bank teller AND feminist" is more likely than "bank teller" alone, which is logically impossible.
+</div>
+
+<h4 class="subtopic">Law of Sample Size</h4>
+
+<div class="definition">
+  <strong>Law of sample size:</strong> Smaller samples produce more variance — extreme results are more likely with small samples. (A restaurant with 3 reviews averaging 5.0 is less reliable than one with 3,871 reviews averaging 4.5.)
+</div>
+
+<h4 class="subtopic">Gambler's Fallacy vs. Hot-Hand Effect</h4>
+
+<div class="card compare">
+  <span class="card-label">⚖ Compare: Two Opposing Errors</span>
+  <table>
+    <tr><th></th><th>Gambler's Fallacy</th><th>Hot-Hand Effect</th></tr>
+    <tr><td><strong>Error</strong></td><td>Believing past independent events affect future probabilities (coin flip streak of tails → "heads is due")</td><td>Believing recent successes make future success more likely ("the player is hot!")</td></tr>
+    <tr><td><strong>Reality</strong></td><td>Each event is independent; past outcomes don't change future probabilities</td><td>Short-term streaks can often be explained as random variation</td></tr>
+    <tr><td><strong>Direction of error</strong></td><td>Expects correction (heads after many tails)</td><td>Expects continuation (more hits after hits)</td></tr>
+  </table>
+</div>
+
+<h4 class="subtopic">Other Key Heuristics</h4>
+
+<table>
+  <tr><th>Heuristic</th><th>Definition</th><th>Example</th></tr>
+  <tr><td><strong>Availability heuristic</strong></td><td>Estimating frequency/probability based on how easily examples come to mind</td><td>Flying seems more dangerous than driving because plane crashes are more vivid in memory (despite being statistically safer)</td></tr>
+  <tr><td><strong>Anchoring</strong></td><td>Initial values ("anchors") disproportionately influence final estimates; different starting points → different outcomes</td><td>8×7×6×5×4×3×2×1 estimated higher than 1×2×3×4×5×6×7×8 because of the starting anchor</td></tr>
+  <tr><td><strong>Recognition heuristic</strong></td><td>Placing higher value on the option you recognize over the novel one</td><td>Hamburg vs. Hamm — choose Hamburg because you recognize it</td></tr>
+  <tr><td><strong>Fluency heuristic</strong></td><td>Assigning higher value to the option recognized more easily/quickly (processed more fluently)</td><td>More pronounceable stock names perform better (Clearman vs. Aegeadux)</td></tr>
+  <tr><td><strong>One-clever-cue</strong></td><td>Basing a decision on a single most informative cue</td><td>Going to the nearest coffee shop</td></tr>
+  <tr><td><strong>Take-the-best-cue</strong></td><td>Considering cues in order of predictive validity, stopping when one discriminates</td><td>Want a latte under $5 on campus → narrow down step by step</td></tr>
+  <tr><td><strong>Fast-and-frugal search tree</strong></td><td>A decision tree using simple yes/no questions</td><td>Avalanche prediction checklist</td></tr>
+  <tr><td><strong>Tallying</strong></td><td>Counting the number of cues that favour each alternative</td><td>Avalanche: 3 of 7 cues present → high risk</td></tr>
+  <tr><td><strong>Deliberation-without-attention</strong></td><td>Unconscious processing leads to better decisions for complex problems after "sleeping on it"</td><td>Decision to study abroad in Paris becoming clearer after not consciously thinking about it</td></tr>
+  <tr><td><strong>Zero price effect</strong></td><td>Irrational preference for a FREE product over a product priced slightly above zero</td><td>90% choose free Hershey's kiss over 25-cent Lindt, but only 40% choose free when Lindt is 26 cents</td></tr>
+</table>
+
+<h3 class="topic">Decision Making: Utility, Expected Value, Prospect Theory</h3>
+
+<h4 class="subtopic">Expected Value</h4>
+
+<div class="definition">
+  <strong>Expected value = value × probability</strong>
+  <br>E.g., 5% chance of $1,000 = $50 expected value; 95% chance of $100 = $95 expected value → rationally, choose (B).
+</div>
+
+<div class="definition">
+  <strong>Rational choice theory / normative approach:</strong> We should decide by maximizing expected value — purely logical, mathematical.
+  <strong>Descriptive approach:</strong> How people actually decide — takes into account beliefs, emotions, subjective values, biases.
+</div>
+
+<h4 class="subtopic">Loss Aversion & Prospect Theory (Kahneman & Tversky, 1979)</h4>
+
+<div class="definition">
+  <strong>Loss aversion:</strong> Losses feel psychologically larger than equivalent gains. Losing $100 feels worse than gaining $100 feels good.
+</div>
+
+<div class="definition">
+  <strong>Prospect theory:</strong> People evaluate outcomes relative to a reference point (not in absolute terms), and the function is steeper for losses than gains. Key insight: people are risk-averse for gains ("I'll take the sure thing") but risk-seeking for losses ("I'll gamble to avoid the sure loss").
+</div>
+
+<p><strong>Framing effect:</strong> Exactly the same options described as gains vs. losses produce different decisions. "400 will die" (loss frame) → most choose the risky option. "200 will be saved" (gain frame) → most choose the sure option. Programs A/X and B/Y are mathematically identical but psychologically distinct.</p>
+
+<h4 class="subtopic">Status Quo Bias and Sunk Cost Effect</h4>
+
+<div class="definition">
+  <strong>Status quo bias:</strong> Preferring the current state of affairs; change requires effort, so we default to inaction even when changing would be better.
+</div>
+
+<div class="definition">
+  <strong>Sunk cost effect:</strong> Continuing an endeavour because of past investment (time, money, effort) even when the best decision is to stop. E.g., sitting through a terrible movie because you paid for it.
+</div>
+
+<div class="card exam-tip">
+  <span class="card-label">🎯 Exam Trap: Sunk Cost vs. Status Quo</span>
+  <strong>Sunk cost</strong> = continuing because of PAST investment ("I paid for the movie ticket, so I'll finish it"). <br>
+  <strong>Status quo bias</strong> = preferring INACTION to avoid the cost of change ("I won't switch jobs even if they're equal pay because switching requires effort"). <br>
+  Practice Q answer: "waiting to sell house for good price when prices have fallen" = sunk cost (continuing to hold because you invested in buying it, hoping to recoup).
+</div>
+
+<div class="mcq-section">
+  <h3>🎯 Week 9 Practice MCQs</h3>
+
+  <div class="mcq-q">
+    <p>1. You buy a jacket impulsively because it reminds you of summer vacation. Which system drove this?</p>
+    <ul class="mcq-options">
+      <li>a) System 2 — deliberate association of jacket with memory</li>
+      <li class="correct">b) System 1 — fast, automatic, heuristic-based decision ✓</li>
+      <li>c) Both systems working in opposition</li>
+      <li>d) Loss aversion — avoiding the loss of the memory</li>
+      <li>e) Sunk cost effect</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>2. Linda is 31, single, outspoken, and a philosophy graduate deeply concerned with social justice. Which is more probable: (A) Linda is a bank teller, or (B) Linda is a bank teller and active in the feminist movement?</p>
+    <ul class="mcq-options">
+      <li>a) (B) is more probable — the description fits a feminist bank teller</li>
+      <li class="correct">b) (A) is more probable — the conjunction rule means P(A AND B) ≤ P(A) ✓</li>
+      <li>c) They are equally probable</li>
+      <li>d) Cannot be determined without base rates</li>
+      <li>e) (B) is more probable because base rates support feminist bank tellers</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>3. Prospect theory explains why most people choose "a sure gain of $240" over "25% chance of $1,000 / 75% nothing" even though the expected value is higher for the gamble. This demonstrates:</p>
+    <ul class="mcq-options">
+      <li>a) Loss aversion with a loss frame</li>
+      <li class="correct">b) Risk aversion in the gain frame — people prefer a sure gain over gambling even when the gamble has higher expected value ✓</li>
+      <li>c) Status quo bias — maintaining current wealth</li>
+      <li>d) Sunk cost — the $240 has already been mentally spent</li>
+      <li>e) The framing effect — $1,000 framed as a potential gain is underweighted</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>4. A political candidate spends her budget on creating recognizable ads and personal appearances rather than hiring analytics firms. This works because of:</p>
+    <ul class="mcq-options">
+      <li>a) One-clever-cue heuristic</li>
+      <li class="correct">b) Recognition and fluency heuristics — voters choose familiar, easily processed candidates over unknown ones ✓</li>
+      <li>c) Tallying heuristic — counting positive features</li>
+      <li>d) Deliberation without attention</li>
+      <li>e) Take-the-best-cue</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>5. The normative approach to decision making differs from the descriptive approach in that:</p>
+    <ul class="mcq-options">
+      <li>a) The descriptive approach describes rational decisions; the normative approach describes irrational ones</li>
+      <li class="correct">b) The normative approach prescribes how decisions should be made based on rational/logical calculations; the descriptive approach describes how people actually decide, including their beliefs and biases ✓</li>
+      <li>c) The normative approach is based on average people's choices</li>
+      <li>d) They differ only in the time required to reach a decision</li>
+      <li>e) The descriptive approach relies on expected value calculations</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════ -->
+<h2 class="week-header" id="w10">WEEK 10 (Lecture 10) — Reasoning & Problem Solving</h2>
+
+<h3 class="topic">What is Reasoning?</h3>
+
+<div class="definition">
+  <strong>Reasoning:</strong> The process of drawing conclusions and making inferences from available facts, evidence, or premises.
+</div>
+
+<div class="card compare">
+  <span class="card-label">⚖ Deductive vs. Inductive Reasoning</span>
+  <table>
+    <tr><th></th><th>Deductive Reasoning</th><th>Inductive Reasoning</th></tr>
+    <tr><td><strong>Direction</strong></td><td>General → Specific</td><td>Specific → General</td></tr>
+    <tr><td><strong>Guarantee</strong></td><td>If premises are true AND argument is valid, conclusion is GUARANTEED to be true</td><td>Conclusion is probabilistic — can be strong or weak, never certain</td></tr>
+    <tr><td><strong>Quality</strong></td><td>Valid (correct structure) + Sound (valid + true premises)</td><td>Strong (high probability) + Cogent (strong + true premises)</td></tr>
+  </table>
+</div>
+
+<h3 class="topic">Deductive Reasoning</h3>
+
+<h4 class="subtopic">Categorical Syllogisms</h4>
+
+<div class="definition">
+  <strong>Syllogism:</strong> A deductive argument with premises that lead to a conclusion.
+  <br>
+  <strong>Valid:</strong> The conclusion follows from the premises (regardless of whether premises are true).
+  <br>
+  <strong>Sound:</strong> Valid AND premises are actually true.
+</div>
+
+<h4 class="subtopic">Conditional Syllogisms</h4>
+
+<p>Form: "If P, then Q" (P = antecedent, Q = consequent)</p>
+
+<table>
+  <tr><th>Form</th><th>Structure</th><th>Valid?</th><th>Example</th></tr>
+  <tr><td><strong>Modus ponens</strong></td><td>P is true → Q must be true</td><td><span class="badge badge-valid">VALID</span></td><td>If it rains, sidewalk is wet. It rained. Therefore, sidewalk is wet.</td></tr>
+  <tr><td><strong>Modus tollens</strong></td><td>Q is false → P must be false</td><td><span class="badge badge-valid">VALID</span></td><td>If it rains, sidewalk is wet. Sidewalk is NOT wet. Therefore, it did NOT rain.</td></tr>
+  <tr><td><strong>Affirming the consequent</strong></td><td>Q is true → P must be true</td><td><span class="badge badge-invalid">INVALID</span></td><td>Sidewalk IS wet. Therefore it rained. (But maybe the sprinklers ran!)</td></tr>
+  <tr><td><strong>Denying the antecedent</strong></td><td>P is false → Q must be false</td><td><span class="badge badge-invalid">INVALID</span></td><td>It did NOT rain. Therefore sidewalk is NOT wet. (But sprinklers!)</td></tr>
+</table>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Wason Selection Task (1966)</span>
+  <p><strong>Rule:</strong> "If a card has an A on one side, it has a 3 on the other."<br>
+  Cards: A, 3, D, 7</p>
+  <p><strong>Most common (wrong) answer:</strong> A and 3. (A = modus ponens, valid. 3 = affirming the consequent, INVALID.)</p>
+  <p><strong>Correct answer:</strong> A and 7. (A = check modus ponens; 7 = check modus tollens — if the other side is A, the rule is violated.)</p>
+  <p><strong>Less than 10% get it right</strong> — we systematically confirm rather than disconfirm the rule.</p>
+  <p><strong>Social context version (Cosmides & Tooby, 1992):</strong> "If you are drinking alcohol, you must be over 19." Cards: Beer, Coke, 16-year-old, 25-year-old. → 75–90% correct. The "cheater detection" goal makes the logical structure intuitive via deontic rules (rules about what's permitted/forbidden).</p>
+</div>
+
+<div class="card exam-tip">
+  <span class="card-label">🎯 Wason Selection Task Trap</span>
+  <strong>The Wason task answer</strong>: For "If A, then 3" with cards A, 3, D, 7: Select A (valid modus ponens — check if 3 is on back) AND 7 (valid modus tollens — check if A is on back, which would violate the rule). Do NOT select 3 — this would be affirming the consequent. Do NOT select D — denying the antecedent. The answer key confirms: A and 7.
+</div>
+
+<h3 class="topic">Inductive Reasoning</h3>
+
+<h4 class="subtopic">Property Induction</h4>
+
+<div class="definition">
+  <strong>Property induction:</strong> Generalizing a property from one exemplar of a category to other members.
+  <br>
+  <strong>Premise-conclusion similarity:</strong> Higher similarity between premise and conclusion → stronger induction.
+  <br>
+  <strong>Premise typicality:</strong> More typical premises (crows) lead to stronger inductions than atypical ones (penguins).
+</div>
+
+<h4 class="subtopic">Premise Diversity and Monotonicity</h4>
+
+<ul>
+  <li><strong>Premise diversity:</strong> Using diverse exemplars (Nepal and Poland vs. Poland and Ukraine) that still share the property makes the generalization stronger — if two very different things share a property, it's more likely to generalize broadly.</li>
+  <li><strong>Premise monotonicity:</strong> More premises showing the property → stronger induction. Each additional confirming example adds strength.</li>
+</ul>
+
+<h4 class="subtopic">Confirmation Bias</h4>
+
+<div class="definition">
+  <strong>Confirmation bias:</strong> The tendency to seek, favor, and remember evidence that confirms our existing beliefs rather than seeking disconfirming evidence.
+  <br>E.g., In the Wason task, people select card 3 to confirm the rule instead of card 7 to potentially disconfirm it.
+  <br>E.g., A doctor who commits to a diagnosis early seeks confirmatory tests rather than ruling alternatives out.
+</div>
+
+<h3 class="topic">Causal Reasoning</h3>
+
+<h4 class="subtopic">Causal Reasoning and Directionality</h4>
+
+<div class="definition">
+  <strong>Causal reasoning:</strong> Understanding the relationship between a cause and its effect. Causation is directional (A → B, not B → A). We are faster at identifying cause-effect sequences than effect-cause sequences.
+</div>
+
+<div class="definition">
+  <strong>Causal launching:</strong> The perception of one object causing another to move upon collision — both adults and infants perceive this causally (even from still images suggesting a sequence). Shows our understanding of physical causality is built-in.
+</div>
+
+<h4 class="subtopic">Causal Induction: 4 Cues</h4>
+
+<table>
+  <tr><th>Cue</th><th>Definition</th><th>Example</th></tr>
+  <tr><td><strong>Covariation</strong></td><td>Events that co-occur (vary together) are more likely to be causally related</td><td>Sleeping 7+ hours and being happy covary</td></tr>
+  <tr><td><strong>Temporal order</strong></td><td>Causes precede effects; earlier events are more likely to be causes</td><td>Eating fruit → sticky feet → builds nests (causal chain)</td></tr>
+  <tr><td><strong>Intervention</strong></td><td>An external manipulation that changes an effect suggests a causal link (intervention distinguishes correlation from causation)</td><td>Ice cream sales and murder rates correlate — but weather INTERVENES as a third cause</td></tr>
+  <tr><td><strong>Prior knowledge</strong></td><td>Background knowledge about how things work prevents false causal attributions</td><td>Roosters crow at sunrise — but we know they don't cause it (despite covariation and temporal order)</td></tr>
+</table>
+
+<div class="definition">
+  <strong>Illusory correlations:</strong> Perceiving causal/correlational relationships between variables that don't actually relate. Tendency to associate statistically infrequent events.
+  <br>E.g., superstition — wearing your "lucky shirt" when your team wins and believing it caused the win.
+</div>
+
+<div class="definition">
+  <strong>Counterfactual reasoning:</strong> Thinking about alternative scenarios ("what if X had happened instead?"). Helps us understand past events and plan future behaviour.
+</div>
+
+<h3 class="topic">Bayesian Inference</h3>
+
+<div class="definition">
+  <strong>Bayes' Theorem:</strong>
+  <pre style="background: var(--surface2); padding: 1rem; border-radius: 4px; font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; margin: 0.5rem 0;">
+P(H|E) = [P(E|H) × P(H)] / P(E)
+
+P(H|E) = Posterior probability (probability that H is true given evidence E)
+P(E|H) = Likelihood (probability of observing E if H is true)
+P(H)   = Prior probability (probability of H before seeing evidence)
+P(E)   = Probability of the evidence (normalizing factor — scales result to 0–1)
+  </pre>
+</div>
+
+<p><strong>Key insight:</strong> You need to weigh your prior probability (base rate) when interpreting evidence. A positive mammogram with 1% base rate has a very different meaning than a positive test when 50% of people have the condition.</p>
+
+<p><strong>Bayesian Brain:</strong> Many perceptual, cognitive, and decision processes can be modeled as Bayesian — we combine prior knowledge with new evidence to update our beliefs. Perceptually: "How does this retinal image correspond to the real world?" Causally: "What's the most likely cause of this observation?"</p>
+
+<div class="card exam-tip">
+  <span class="card-label">🎯 Exam Note on Formulas</span>
+  You don't need to calculate with Bayes' formula. You need to know the terms and what they mean, and understand examples. You also don't need to memorize expected value calculations beyond the basic formula (expected value = value × probability).
+</div>
+
+<h3 class="topic">Problem Solving</h3>
+
+<table>
+  <tr><th>Concept</th><th>Definition</th></tr>
+  <tr><td><strong>Goal state</strong></td><td>Where the agent wants to be</td></tr>
+  <tr><td><strong>Current state</strong></td><td>Where the agent currently is</td></tr>
+  <tr><td><strong>Actions/operators</strong></td><td>The moves available to get from current to goal state</td></tr>
+  <tr><td><strong>Routine problems</strong></td><td>Familiar; solution path is known (e.g., $80 ÷ $20)</td></tr>
+  <tr><td><strong>Nonroutine problems</strong></td><td>Novel; goal and current state are clear, but path is not</td></tr>
+  <tr><td><strong>Well-defined problems</strong></td><td>Clear given/goal states and available actions (e.g., math problem)</td></tr>
+  <tr><td><strong>Ill-defined problems</strong></td><td>Unclear states or actions (e.g., "How can I be happier?")</td></tr>
+</table>
+
+<h4 class="subtopic">Problem-Solving Processes</h4>
+
+<ul>
+  <li><strong>Insight:</strong> Sudden "a-ha!" moment of solution discovery — common in creative problems. (Duncker's candle problem)</li>
+  <li><strong>Transfer:</strong> Applying solutions from one problem to another. Writing skills transfer across subjects; sports teach general resilience.</li>
+  <li><strong>Random trial and error:</strong> Trying random solutions until one works. Inefficient for complex problems.</li>
+  <li><strong>Means-end analysis:</strong> Setting specific goals and subgoals; identifying the difference between current and goal state, then working to reduce it. (Like breaking a research paper into stages.)</li>
+</ul>
+
+<h4 class="subtopic">Expert Problem Solving and Chess Expertise</h4>
+
+<p>Experts organize problem information according to deep structural principles (underlying physics equations for physics problems), not surface features (whether it has a pulley). Chess experts chunk board positions into meaningful units — they can remember realistic board positions far better than novices, but show no advantage for random piece arrangements.</p>
+
+<p>Key: Expertise is domain-specific, not general intelligence. Experience matters more than innate ability for gaining expertise.</p>
+
+<div class="mcq-section">
+  <h3>🎯 Week 10 Practice MCQs</h3>
+
+  <div class="mcq-q">
+    <p>1. "All deciduous trees shed leaves annually. Maples are deciduous. Therefore, maples shed leaves annually." Is this argument valid and sound?</p>
+    <ul class="mcq-options">
+      <li class="correct">a) Valid and sound — the conclusion follows necessarily from the premises, and the premises are true ✓</li>
+      <li>b) Valid but not sound — conclusion follows but premises are false</li>
+      <li>c) Sound but not valid — premises are true but conclusion doesn't follow</li>
+      <li>d) Neither valid nor sound</li>
+      <li>e) Cannot be determined without empirical testing</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>2. "No mammals are birds. All mammals are animals. Therefore, no animals are birds." Is this valid?</p>
+    <ul class="mcq-options">
+      <li class="correct">b) FALSE — the conclusion is invalid. Not all animals are mammals; birds are animals but not mammals, so the conclusion "no animals are birds" is false ✓</li>
+      <li>a) TRUE — it follows from the premises</li>
+      <li>c) Cannot be determined from the information given</li>
+      <li>d) True but unsound</li>
+      <li>e) Valid but not sound</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>3. In the Wason Selection Task with rule "If A then 3," the logically correct cards to flip are A and 7 because:</p>
+    <ul class="mcq-options">
+      <li>a) A (modus ponens) and 3 (affirming the consequent)</li>
+      <li class="correct">b) A (modus ponens — check if rule holds) and 7 (modus tollens — if back has A, rule is violated) ✓</li>
+      <li>c) D and 7 (both non-target cards need checking)</li>
+      <li>d) A and 3 (both sides of the conditional need direct verification)</li>
+      <li>e) Only A is needed</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>4. What form does this argument take? P1: If X then Y. P2: Y is true. Conclusion: X must be true.</p>
+    <ul class="mcq-options">
+      <li>a) Modus ponens — valid</li>
+      <li>b) Modus tollens — valid</li>
+      <li>c) Denying the antecedent — invalid</li>
+      <li class="correct">d) Affirming the consequent — invalid ✓</li>
+      <li>e) Categorical syllogism</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>5. You throw a paper plane and it floats to the ground. You throw a tennis ball and it doesn't bounce. You roll a marble and it takes a sudden sharp turn. You push a truck and it rolls easily. You bounce a basketball and it deflates immediately. Which should receive the highest probabilistic causal weight?</p>
+    <ul class="mcq-options">
+      <li class="correct">a) You throw a paper plane and it floats to the ground — this is expected and consistent with prior knowledge ✓</li>
+      <li>b) Tennis ball not bouncing</li>
+      <li>c) Marble taking sharp turn</li>
+      <li>d) Truck rolling easily</li>
+      <li>e) Basketball deflating immediately</li>
+    </ul>
+    <div class="answer">The highest probabilistic weight should go to the EXPECTED outcome (paper plane floating = ~1.0). The others are all unexpected/anomalous outcomes that violate prior knowledge (low probabilistic weights).</div>
+  </div>
+
+  <div class="mcq-q">
+    <p>6. Confirmation bias is best demonstrated by which Wason task behavior?</p>
+    <ul class="mcq-options">
+      <li>a) Selecting D — the irrelevant card</li>
+      <li class="correct">b) Selecting card 3 to verify that the other side has an A — this confirms the rule rather than testing it against potential violations ✓</li>
+      <li>c) Selecting A and 7 correctly</li>
+      <li>d) Refusing to flip any cards</li>
+      <li>e) Using the social context version instead of abstract</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════ -->
+<h2 class="week-header" id="w11">WEEK 11 (Lecture 11) — Knowledge</h2>
+
+<h3 class="topic">What is Knowledge?</h3>
+
+<div class="definition">
+  <strong>Knowledge:</strong> What we've learned about the world — obtained through perception + attention, refined through reasoning, stored in memory.
+</div>
+
+<div class="definition">
+  <strong>Embodied cognition (grounded cognition):</strong> Shared representations are used for perception, action, AND knowledge. Seeing a pen, using a pen, and thinking about a pen all activate overlapping representations. Cognition is grounded in bodily and perceptual experience — not purely abstract symbolic processing.
+</div>
+
+<h3 class="topic">Categorization and Concepts</h3>
+
+<div class="definition">
+  <strong>Categorization:</strong> The process of grouping items together and distinguishing them from others. One of the most fundamental cognitive operations.
+  <br>
+  <strong>Concept:</strong> The mental representation of an object/idea category. Can be concrete (raccoon) or abstract (happiness).
+</div>
+
+<h4 class="subtopic">Feature-Based Categorization</h4>
+
+<p>Categories defined by sets of characteristic features. Category membership is based on similarity/resemblance to other members.</p>
+
+<div class="definition">
+  <strong>Family resemblance:</strong> Items in a category tend to share features, but no single feature is necessary or sufficient for all members (Wittgenstein). E.g., "birds can fly" — but ostriches can't fly; still birds because they have enough other bird features.
+</div>
+
+<h3 class="topic">Prototype Theory</h3>
+
+<div class="definition">
+  <strong>Prototype theory:</strong> Each category is represented by a prototype — a typical/ideal member that is the average of category members. Novel items are categorized by comparing their similarity to the prototype.
+</div>
+
+<div class="definition">
+  <strong>Typicality effect:</strong> Some members are more typical (closer to the prototype) and therefore processed faster, named first when listing examples, and verified more quickly as category members.
+  <br>
+  <strong>Graded membership:</strong> Category membership is not binary — some members are better examples than others (robin is a better bird than penguin).
+</div>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Rosch's Category Priming Task (1975)</span>
+  <p><strong>Method:</strong> Participants heard a colour name, then judged whether two colour patches were the same or different.</p>
+  <p><strong>Result:</strong> Priming effects were stronger for more prototypical (focal) colours than atypical ones. Supports typicality effect — more prototypical items have stronger activation and processing advantage.</p>
+</div>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Posner et al.'s (1967) Dot Pattern Classification Task</span>
+  <p><strong>Method:</strong> Participants saw distorted dot patterns, classified as Category A or B (training phase). Then saw new distortions and were asked to categorize them (test phase). Critically, participants never saw the PROTOTYPE pattern during training.</p>
+  <p><strong>Results:</strong></p>
+  <ul>
+    <li>Participants successfully categorized novel distortions</li>
+    <li>High confidence they had seen the prototype — but they hadn't</li>
+  </ul>
+  <p><strong>Conclusion:</strong> Participants abstracted an averaged "prototype" from the distortions seen during training — supports prototype theory. The mind converges on the central tendency of a category.</p>
+</div>
+
+<h3 class="topic">Exemplar Theory</h3>
+
+<div class="definition">
+  <strong>Exemplar theory:</strong> Categories are represented by storing ALL specific examples (exemplars) encountered, not a single average prototype. Categorization happens by comparing new items to ALL stored exemplars and taking a weighted vote.
+</div>
+
+<div class="card compare">
+  <span class="card-label">⚖ Compare: Prototype vs. Exemplar Theory</span>
+  <table>
+    <tr><th></th><th>Prototype Theory</th><th>Exemplar Theory</th></tr>
+    <tr><td><strong>Representation</strong></td><td>Single abstracted average</td><td>All specific examples ever encountered</td></tr>
+    <tr><td><strong>Categorization mechanism</strong></td><td>Compare new item to prototype (average)</td><td>Compare new item to ALL stored exemplars</td></tr>
+    <tr><td><strong>Advantage</strong></td><td>Efficient — only one representation per category</td><td>Can capture correlated features (X and Y tend to occur together in a category)</td></tr>
+    <tr><td><strong>Disadvantage</strong></td><td>Can't capture within-category correlations — the average loses covariance structure</td><td>Computationally expensive — must compare to all stored examples</td></tr>
+    <tr><td><strong>Handles atypical items</strong></td><td>Poorly — a platypus is a very bad mammal</td><td>Better — a stored platypus exemplar provides a reference</td></tr>
+    <tr><td><strong>Key evidence</strong></td><td>Posner et al.'s dot pattern study</td><td>Medin et al.'s correlated features study</td></tr>
+  </table>
+</div>
+
+<div class="card experiment">
+  <span class="card-label">🧪 Experiment: Medin et al. (1982) — Correlated Features Task</span>
+  <p><strong>Question:</strong> Can people learn that two features tend to co-occur within a category (e.g., "has X and tends to have Y")?</p>
+  <p><strong>Finding:</strong> Participants learned correlated features — they used the correlation between symptoms to make better category judgements.</p>
+  <p><strong>Key point:</strong> A prototype can't capture this — the average loses the covariance between features. You need stored exemplars to notice "X and Y occur together."</p>
+  <p><strong>Conclusion:</strong> Supports exemplar theory — actual stored examples preserve feature correlations that prototypes cannot.</p>
+</div>
+
+<h4 class="subtopic">Ad-Hoc Categorization</h4>
+
+<div class="definition">
+  <strong>Ad-hoc categorization:</strong> Categorizing items based on goals or themes rather than perceptual characteristics. E.g., "things to take out of the house in a fire" — not a pre-existing category, but one created on the fly for a specific purpose.
+</div>
+
+<h4 class="subtopic">Gomez et al. (2019) — Expertise and Categorization</h4>
+
+<p>Pokémon experts showed selective brain activation for Pokémon images in object-selective cortex (normally for common objects). Shows that expertise creates new object categories in the brain — the basic level can shift for domain experts. This is related to the finding by Tanaka & Taylor (1991): experts categorize at a more specific (subordinate) level than novices (expert bird enthusiasts more quickly name subordinate "blue jay" than basic "bird").</p>
+
+<h3 class="topic">Knowledge Representation and Organization</h3>
+
+<h4 class="subtopic">Hierarchical Organization</h4>
+
+<table>
+  <tr><th>Level</th><th>Description</th><th>Example</th></tr>
+  <tr><td><strong>Superordinate</strong></td><td>Broad, global categories; low internal similarity; subsumes all below</td><td>Fruit, Vehicle, Animal</td></tr>
+  <tr><td><strong>Basic level</strong></td><td>Most commonly used; optimal balance of breadth and specificity; first learned by children; fastest categorization in novices</td><td>Apple, Car, Dog</td></tr>
+  <tr><td><strong>Subordinate</strong></td><td>Specific, detailed; high internal similarity; used by experts</td><td>Fuji apple, Tesla Model 3, Labrador Retriever</td></tr>
+</table>
+
+<p><strong>Tanaka & Taylor (1991):</strong> Expertise shifts the "entry level" — dog and bird experts named subordinate categories (blue jay, labrador) as quickly as basic-level categories. Novices were faster at basic level. Expertise increases the informativeness of subordinate labels.</p>
+
+<h4 class="subtopic">Hierarchical Networks and Semantic Networks</h4>
+
+<p>Hierarchical networks model knowledge as nodes (pieces of information) connected by links (associations). Specific properties are stored at the lowest applicable level — this minimizes redundancy (no need to store "has feathers" at every bird species; store it at the "bird" node, and all subordinates inherit it).</p>
+
+<p><strong>Sentence verification tasks:</strong> Testing how quickly people verify statements like "a robin is a bird" vs. "a penguin is a bird." Faster for typical/closer nodes = reflects hierarchical network structure.</p>
+
+<h4 class="subtopic">Parallel Distributed Processing (PDP) / Connectionism</h4>
+
+<div class="definition">
+  <strong>Connectionism (McClelland & Rumelhart):</strong> An approach where information is distributed across many interconnected units (like neurons), and processing is parallel. No single node "knows" anything — knowledge emerges from the pattern of activations across the network.
+</div>
+
+<p><strong>Key features:</strong></p>
+<ul>
+  <li><strong>Connection weights</strong> — connections between units have different strengths; stronger connections mean stronger influence</li>
+  <li><strong>Excitatory connections</strong> — increase chances the receiving unit activates</li>
+  <li><strong>Inhibitory connections</strong> — reduce chances the receiving unit activates</li>
+  <li><strong>Biologically plausible</strong> — mimics how neurons work; this is a major advantage over single-node semantic networks</li>
+  <li><strong>Parallel processing</strong> — multiple levels of representation (features → letters → words) activate simultaneously, explaining rapid reading</li>
+</ul>
+
+<div class="card exam-tip">
+  <span class="card-label">🎯 Exam Trap: PDP vs. Semantic Networks</span>
+  PDP/connectionism explains how NODES in semantic networks are connected — BUT it's not the same as a hierarchical node-and-link model. PDP is more biologically plausible because it uses distributed, parallel, weighted activations. Semantic networks assume single nodes for concepts; PDP says knowledge is the PATTERN of activation across many units. Practice Q: "Which is TRUE about connectionist models?" → Answer is (c) they are thought to be biologically plausible.
+</div>
+
+<h4 class="subtopic">Family Resemblance and Penguins as Birds</h4>
+
+<p>Practice Q: "How would family resemblance allow a penguin to be categorized as a bird?"<br>Answer: (d) Even though penguins don't fly, they have feathers and beaks like other birds. Family resemblance doesn't require any single feature (like flying) — sharing enough features with other category members (feathers, beak, lays eggs, warm-blooded) qualifies for category membership.</p>
+
+<div class="mcq-section">
+  <h3>🎯 Week 11 Practice MCQs</h3>
+
+  <div class="mcq-q">
+    <p>1. FISH belongs to which level of hierarchical organization?</p>
+    <ul class="mcq-options">
+      <li>a) Superordinate</li>
+      <li class="correct">b) Basic ✓</li>
+      <li>c) Subordinate</li>
+      <li>d) Intermediate</li>
+      <li>e) Deep</li>
+    </ul>
+    <div class="answer">Fish = basic level (animal = superordinate; salmon/tuna = subordinate)</div>
+  </div>
+
+  <div class="mcq-q">
+    <p>2. Medin et al.'s (1982) correlated feature task provided evidence for:</p>
+    <ul class="mcq-options">
+      <li>a) Prototype theory</li>
+      <li class="correct">b) Exemplar theory — only stored exemplars preserve feature correlations; an average prototype cannot ✓</li>
+      <li>c) Hierarchical organization</li>
+      <li>d) Category priming</li>
+      <li>e) Covariation-based causal reasoning</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>3. The typicality effect predicts that you would be FASTER to verify:</p>
+    <ul class="mcq-options">
+      <li class="correct">a) "A robin is a bird" than "A penguin is a bird" — robins are more typical birds ✓</li>
+      <li>b) "A penguin is a bird" than "A robin is a bird"</li>
+      <li>c) Both at the same speed because both are technically birds</li>
+      <li>d) "A fruit bat is a mammal" than "A dog is a mammal"</li>
+      <li>e) Atypical items faster because they require more attention</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>4. In Posner et al.'s dot pattern classification task, participants showed high confidence that they'd seen the prototype even though they hadn't. This most supports:</p>
+    <ul class="mcq-options">
+      <li>a) Exemplar theory — they recognized stored exemplars</li>
+      <li class="correct">b) Prototype theory — participants abstracted an average from the training stimuli, which matched the prototype ✓</li>
+      <li>c) Ad-hoc categorization based on the experimental task</li>
+      <li>d) Hierarchical organization of categories</li>
+      <li>e) The family resemblance principle</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>5. Which of the following is TRUE about connectionist models (PDP)?</p>
+    <ul class="mcq-options">
+      <li>a) They process information serially, one unit at a time</li>
+      <li class="correct">b) They are thought to be biologically plausible because they use parallel distributed processing with weighted connections, mimicking neural networks ✓</li>
+      <li>c) They rely on a single "grandmother cell" type node for each concept</li>
+      <li>d) A and B</li>
+      <li>e) A and C</li>
+    </ul>
+  </div>
+
+  <div class="mcq-q">
+    <p>6. A bird expert and a bird novice are both shown a picture of a blue jay and asked to categorize it. Which pattern do you expect based on Tanaka & Taylor (1991)?</p>
+    <ul class="mcq-options">
+      <li>a) Both are fastest at the superordinate level ("animal")</li>
+      <li>b) The expert categorizes more slowly at all levels</li>
+      <li class="correct">c) The novice is fastest at the basic level ("bird"); the expert is equally fast at basic and subordinate ("blue jay") levels ✓</li>
+      <li>d) Both are equally fast at all levels due to shared visual features</li>
+      <li>e) The expert categorizes more slowly at the subordinate level because it requires more detailed processing</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════ -->
+<div class="exam-traps-master" id="master-traps">
+  <h2>⚠ MASTER EXAM TRAPS LIST — Most Confusing Distinctions</h2>
+
+  <div class="trap-item">
+    <strong>1. Marr's Levels: Algorithmic vs. Computational</strong>
+    <div class="trap-vs">
+      <div class="wrong">❌ "Broadbent's filter is computational because it describes what attention does"</div>
+      <div class="right">✅ Computational = the PURPOSE/GOAL (why attention exists). Algorithmic = the MECHANISM (how it filters). Broadbent describes the mechanism = Algorithmic.</div>
+    </div>
+  </div>
+
+  <div class="trap-item">
+    <strong>2. Primacy vs. Recency — What Eliminates Each</strong>
+    <div class="trap-vs">
+      <div class="wrong">❌ "Filler tasks between learning and recall affect primacy by disrupting rehearsal"</div>
+      <div class="right">✅ Filler tasks eliminate RECENCY (displaces STM). Slower presentation speeds affect PRIMACY (reduces rehearsal time). Never confuse these.</div>
+    </div>
+  </div>
+
+  <div class="trap-item">
+    <strong>3. Anterograde vs. Retrograde Amnesia</strong>
+    <div class="trap-vs">
+      <div class="wrong">❌ "HM had retrograde amnesia because he lost memories"</div>
+      <div class="right">✅ HM = ANTEROGRADE (can't form NEW memories after surgery). Retrograde = losing memories from BEFORE the incident. Clive Wearing has both.</div>
+    </div>
+  </div>
+
+  <div class="trap-item">
+    <strong>4. Where are LTMs Stored?</strong>
+    <div class="trap-vs">
+      <div class="wrong">❌ "Long-term memories are stored in the hippocampus"</div>
+      <div class="right">✅ LTMs are stored in the NEOCORTEX (distributed code). The hippocampus is required for FORMING new memories and initial retrieval — not storage. This is why HM could recall pre-surgery memories.</div>
+    </div>
+  </div>
+
+  <div class="trap-item">
+    <strong>5. Flashbulb Memory: Confidence ≠ Accuracy</strong>
+    <div class="trap-vs">
+      <div class="wrong">❌ "Flashbulb memories are more accurate because they're more vivid"</div>
+      <div class="right">✅ Flashbulb memories have HIGHER confidence but SIMILAR accuracy compared to other memories. We feel more certain, not more correct.</div>
+    </div>
+  </div>
+
+  <div class="trap-item">
+    <strong>6. Gestalt Principles — Bottom-Up, Not Top-Down</strong>
+    <div class="trap-vs">
+      <div class="wrong">❌ "Gestalt principles are top-down because they use knowledge to group objects"</div>
+      <div class="right">✅ Gestalt principles are BOTTOM-UP — they are triggered by the stimulus properties themselves (proximity, similarity, etc.), not by prior knowledge or expectations.</div>
+    </div>
+  </div>
+
+  <div class="trap-item">
+    <strong>7. Patient DF — Which Pathway is Damaged?</strong>
+    <div class="trap-vs">
+      <div class="wrong">❌ "DF had 'where' pathway damage so she couldn't locate the slot"</div>
+      <div class="right">✅ DF had "WHAT" (ventral/temporal) pathway damage. She couldn't consciously perceive orientation but could ACT on it. Balint's = "where" (parietal) damage.</div>
+    </div>
+  </div>
+
+  <div class="trap-item">
+    <strong>8. Feature Search vs. Conjunction Search — Set Size Effects</strong>
+    <div class="trap-vs">
+      <div class="wrong">❌ "RT increases with more items in both feature and conjunction search"</div>
+      <div class="right">✅ RT is FLAT for feature search (parallel processing, pop-out). RT increases LINEARLY for conjunction search (serial processing). This is the defining difference.</div>
+    </div>
+  </div>
+
+  <div class="trap-item">
+    <strong>9. Wason Selection Task — Which Cards to Flip</strong>
+    <div class="trap-vs">
+      <div class="wrong">❌ "Select A and 3 to verify the rule"</div>
+      <div class="right">✅ Select A (modus ponens) and 7 (modus tollens). Flipping 3 is affirming the consequent (invalid). 7 could falsify the rule if A is on the back.</div>
+    </div>
+  </div>
+
+  <div class="trap-item">
+    <strong>10. Grice's Maxims — Manner vs. Quantity</strong>
+    <div class="trap-vs">
+      <div class="wrong">❌ "Spelling out M-C-D-O-N-A-L-D-S violates Quantity"</div>
+      <div class="right">✅ It violates MANNER (not clear and orderly). Quantity = too much or too little information. Manner = how clearly/orderly it's expressed.</div>
+    </div>
+  </div>
+
+  <div class="trap-item">
+    <strong>11. Prototype vs. Exemplar — Feature Correlations</strong>
+    <div class="trap-vs">
+      <div class="wrong">❌ "A prototype can capture that having X and Y tend to co-occur"</div>
+      <div class="right">✅ Prototypes CANNOT capture feature correlations — the average loses covariance structure. Only EXEMPLAR theory preserves these correlations through stored instances.</div>
+    </div>
+  </div>
+
+  <div class="trap-item">
+    <strong>12. System 1 vs. System 2</strong>
+    <div class="trap-vs">
+      <div class="wrong">❌ "System 1 is careful and deliberate; System 2 is automatic"</div>
+      <div class="right">✅ System 1 = FAST, automatic, effortless. System 2 = SLOW, deliberate, controlled. The exam will NOT clarify this.</div>
+    </div>
+  </div>
+
+  <div class="trap-item">
+    <strong>13. Sunk Cost vs. Status Quo Bias</strong>
+    <div class="trap-vs">
+      <div class="wrong">❌ "Not switching jobs because you're comfortable = sunk cost"</div>
+      <div class="right">✅ Sitting through a bad movie because you paid = SUNK COST (past investment drives continuation). Not switching jobs when options are equal = STATUS QUO BIAS (preference for inaction/current state).</div>
+    </div>
+  </div>
+
+  <div class="trap-item">
+    <strong>14. EEG Methods — N400 vs. P600</strong>
+    <div class="trap-vs">
+      <div class="wrong">❌ "Use N400 for garden path sentences like 'The horse raced past the barn fell'"</div>
+      <div class="right">✅ N400 = semantic violations (~400 ms). P600 = syntactic violations/reanalysis (~600 ms). Garden path sentences require SYNTACTIC reanalysis = P600.</div>
+    </div>
+  </div>
+
+  <div class="trap-item">
+    <strong>15. Modal Model WM vs. Baddeley's WM</strong>
+    <div class="trap-vs">
+      <div class="wrong">❌ "STM and WM are the same in all models"</div>
+      <div class="right">✅ Modal model conflates STM and WM. Baddeley's model treats WM as a multi-component active system (central executive + buffers). The key insight: Baddeley's WM is NOT just passive STM storage — it actively manipulates information.</div>
+    </div>
+  </div>
+
+  <div class="trap-item">
+    <strong>16. Sapir-Whorf — Strong vs. Weak</strong>
+    <div class="trap-vs">
+      <div class="wrong">❌ "Winawer et al. supports the strong version — language determines thought"</div>
+      <div class="right">✅ Winawer supports the WEAK version — the Russian colour advantage disappears with verbal interference, showing it's a linguistic (not perceptual) effect. Language shapes higher cognitive processes, not basic perception.</div>
+    </div>
+  </div>
+
+  <div class="trap-item">
+    <strong>17. Phonological Similarity Effect — Sounds, Not Meanings</strong>
+    <div class="trap-vs">
+      <div class="wrong">❌ "Semantically similar words (huge, big, wide) should be harder to keep distinct in WM"</div>
+      <div class="right">✅ The phonological buffer stores SOUNDS, not meanings. Semantically similar words are NOT harder. Only PHONOLOGICALLY similar words (B, C, P, T, V) are harder to keep distinct.</div>
+    </div>
+  </div>
+
+  <div class="trap-item">
+    <strong>18. Implicit vs. Explicit Memory in Amnesia</strong>
+    <div class="trap-vs">
+      <div class="wrong">❌ "Amnesics can't do word stem completion because their memory is impaired"</div>
+      <div class="right">✅ In Graf et al. (1984), amnesics performed like CONTROLS on word stem completion (implicit/priming test) but worse on free recall and cued recall (explicit tests). Implicit memory is relatively PRESERVED in anterograde amnesia.</div>
+    </div>
+  </div>
+</div>
+
+<!-- Application Scenarios -->
+<div style="margin: 3rem 0;">
+  <h2 class="week-header" style="margin-top: 2rem;">📋 Application Scenarios</h2>
+
+  <div class="scenario">
+    <span class="scenario-label">Application Scenario 1: The Airport Security Officer</span>
+    <p>An airport baggage screener has been working for 4 hours on a night shift. Their task requires them to detect dangerous items in luggage x-rays, but dangerous items appear very rarely (roughly once per 400 scans).</p>
+    <p><strong>Apply concepts:</strong> (1) Attentional vigilance decline over time — sustained attention is difficult, especially for rare events (targets that appear very infrequently in a vigilance task are hard to detect). (2) Base rate fallacy — an item flagging suspicious isn't guaranteed dangerous because of the low base rate (most scans are safe). (3) Confirmation bias — a screener who "pattern-matches" to dangerous items might confirm suspicious shapes. (4) Conjunction search — identifying a dangerous item requires searching for a combination of shape + material + density features, using serial processing. (5) Signal detection theory concepts — distinguishing true positives from false alarms under fatigue.</p>
+  </div>
+
+  <div class="scenario">
+    <span class="scenario-label">Application Scenario 2: Studying for Your PSY270 Final</span>
+    <p>You have two weeks before your final exam. You've been reading your notes once and then moving on.</p>
+    <p><strong>Apply concepts:</strong> (1) Maintenance rehearsal is insufficient — just rereading doesn't improve LTM (Craik & Watkins). (2) Use elaborative rehearsal — link concepts to personal examples (levels of processing). (3) Space out studying — 2 weeks = good spacing opportunity (spacing effect; Cepeda et al.). (4) Generation effect — write out answers from memory without looking at notes. (5) Encoding specificity — try to match study context to test context if possible. (6) Summarization — explaining concepts in your own words outperforms highlighting/rereading (Bretzing & Kulhavy). (7) Chunking — group related concepts (e.g., all memory disorders together) to stay within working memory capacity limits. (8) Avoid cognitive load — eliminate concurrent tasks (no Netflix + studying); minimize cognitive overlap (visual studying + visual TV).</p>
+  </div>
+</div>
+
+<hr>
+<p style="text-align: center; color: var(--muted); font-size: 0.85rem; font-style: italic; margin-top: 3rem;">
+  PSY270 Complete Exam Study Guide · All weeks covered · Based on Lectures 1–11, Key Terms, and Practice Questions<br>
+  Good luck on your exam! You've got this. 💪
+</p>
+
+</body>
+</html>
